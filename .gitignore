@@ -1,0 +1,4 @@
+# written by evaluate.py and judge.py
+results/
+# written by the evidence download (see README.md)
+data/.cache/

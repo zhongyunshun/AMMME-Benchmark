@@ -1,0 +1,10 @@
+# analyze.py, metrics.py and the notebook
+pandas>=2.0
+pyarrow>=14.0
+Pillow>=10.0
+
+# evaluate.py and judge.py (model calls)
+requests>=2.31
+
+# only to open qa_visualization.ipynb
+jupyter>=1.0

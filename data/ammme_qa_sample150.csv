@@ -1,0 +1,795 @@
+﻿qid,domain,sub_category,q_type,data_class,task_tag,question,answer,evidence_paths
+ammme_001490a5d8f7,Financial,DRM,multiple_choice,charts,Multi-Step & Integrative Analysis,"Using the text’s discussion of the 95th-percentile joint expected shortfall and the figure’s 3D and contour views, which statements correctly characterize how the visual supports the proposed macroprudential calibration of a capital surcharge or insurance premium?
+A. The figure operationalizes the text’s idea of systemic liquidity risk as a joint event by placing the red joint-ES region at about the 136th percentile where Bank A losses are roughly above 4.9–9 billion dollars and Bank B losses are roughly above 3 billion dollars at the same time.
+B. The contour plot shows that Bank A’s stand-alone expected shortfall threshold is higher than Bank B’s, with ES for Firm A near 5.6–9 versus ES for Firm B near 5, consistent with the text’s point that firm-specific own-liquidity risk can differ across banks when setting a surcharge.
+C. The highest-density area of the joint distribution is not inside the red systemic corner but around mid-range losses, with contours peaking near 0.022 around Firm A of about 2 and Firm B of about 3, which supports the text’s framing that the surcharge/insurance is targeted at tail systemic stress rather than the modal outcome.
+D. In the upper-right tail region associated with systemic stress, contour values are much lower, around 0.002–0.006, than in the central mass, indicating that the simultaneous shortfall event used for pricing macroprudential tools is low-probability but severe, exactly as described in the text.
+E. Because the red joint-ES cube/region is formed by combining the green and blue firm-specific panels, the visual confirms the text’s statement that systemic liquidity risk is captured by aggregating the individual bank estimates rather than by looking at either bank in isolation.
+F. The axes and labels indicate losses are measured in percentage points while the plotted surface shows cumulative tail probability in the top panel and exceedance frequencies in the bottom panel, aligning with the text’s claim that the measure is best used as a fixed capital surcharge unrelated to expected losses when banks breach the NSFR threshold individually.
+G. The visual shows asymmetric marginal contributions to systemic risk: crossing Bank A’s ES threshold requires a materially larger loss amount than crossing Bank B’s, so under the text’s rule that a capital surcharge can be based on own risk or marginal contribution, whichever is higher, the calibration would not generally be identical across the two firms.","C,D,E",./Global Financial Stability Report 2011 Apr_p0115.png
+ammme_003e1832d785,Financial,PEQ-G,multiple_choice,time-series plots,Complex Quantitative Reasoning,"An equity analyst is calibrating a long-term growth assumption for a discounted cash flow (DCF) valuation of Starbucks Corp (SBUX). To distinguish between structural growth trends and recent cyclical fluctuations, the analyst must quantify the long-term compound annual growth rate (CAGR) versus the most recent fiscal year performance. Based on the provided revenue data from FY2009 to FY2025, which statement accurately computes these metrics and interprets the growth trajectory?
+A. Long-term CAGR (2009–2025) is ~10.5%, indicating acceleration in recent years as FY2025 growth reached ~8.5%.
+B. Revenue CAGR from the pandemic low (FY2020) to FY2025 is ~15.5%, suggesting the recovery phase is still driving above-trend expansion.
+C. FY2023 to FY2024 revenue growth was ~5.2%, showing stable mid-single-digit expansion before the FY2025 surge.
+D. Total cumulative revenue growth from 2009 to 2025 was ~450%, reflecting a 5.5× increase in top-line scale over the period.
+E. CAGR for the pre-pandemic peak period (FY2019–2023) was ~14.3%, driven by aggressive store count expansion globally.
+F. Long-term CAGR (2009–2025) is ~8.7%, but recent FY2025 growth decelerated to ~2.8%, signaling a maturity phase.
+G. Recent FY2024 to FY2025 growth accelerated to ~9.1%, reversing the deceleration trend seen in FY2023.",F,./SBUX_Revenue_line_stepped.png
+ammme_00427d591721,Financial,PEQ-V,multiple_choice,time-series plots,Decision Support,"You are updating a long-term growth and valuation framework for Cloudflare based only on the provided revenue history and YoY revenue growth profile. Which conclusions are best supported for setting forward-looking assumptions and assessing valuation risk? Select all that apply.
+
+A. The post-2022 period shows a sustained re-acceleration back above 40% YoY by 2024, supporting an unchanged hyper-growth revenue-multiple regime.
+B. The shift from >50% YoY growth in 2020–2021 to ~33% in 2023 implies a higher risk of revenue-multiple compression versus the 2020–2021 valuation context.
+C. Even as percentage growth decelerated after 2021, the company’s absolute annual revenue additions continued to expand into 2025, consistent with scaling on a larger base.
+D. For forecasting, the 2022–2025 revenue CAGR is a more appropriate anchor for the current run-rate than the 2018–2021 CAGR, implying a structurally lower growth assumption in a DCF.
+E. Revenue growth was effectively stable from 2018–2025 because the YoY growth range stayed within roughly a 5 percentage-point band.
+F. The uptick in YoY growth from 2024 to 2025 supports modeling at least a stabilization case (rather than mechanically extending sequential deceleration), even if the level remains far below the 2021 peak.
+G. Because YoY growth stayed above 40% through 2024, a PEG-style framing would justify maintaining the same forward revenue multiple used in 2021.","B,C,D,F",./NET_Revenue_yoy_diverging.png
+ammme_0047ff1ec654,Financial,PEQ-P,multiple_choice,time-series plots,Multi-Step & Integrative Analysis,"What is the most likely explanation for Walmart's net margin expansion from 2022 to 2023?
+A. Revenue growth outpaced operating expense growth
+B. The company reduced its investment in accounts receivable
+C. Operating leverage drove margin expansion despite flat revenue growth
+D. A significant decrease in research and development expenses contributed to margin improvement
+E. The company achieved economies of scale as revenue grew by 6.03%
+F. Net margin expansion was primarily driven by a reduction in cost of goods sold
+G. The improvement in net change in cash directly contributed to the margin expansion",A,./WMT_MixedMetrics_pass0405.png ; ./WMT_MixedMetrics_pass0405.csv
+ammme_0051a7de3852,Financial,PEQ-P,multiple_choice,time-series plots,Complex Quantitative Reasoning,"You are evaluating whether the company’s post-downturn profitability reflects genuine operating leverage and improved earnings quality (i.e., stronger conversion of operating profit into net profit), which could justify a higher valuation multiple. Based on the provided financial time-series, which conclusions are supported by the data? Select all that apply.
+
+A. Revenue CAGR from 2018 to 2025 is (15.202B / 13.318B)^(1/7) − 1 = 5.30%, indicating mid-single-digit top-line compounding.
+B. Operating margin increased from 15.45% in 2020 (1.560B / 10.097B) to 31.08% in 2025 (4.724B / 15.202B), a +15.63 pp expansion, consistent with material operating leverage and/or structurally lower operating costs per dollar of revenue.
+C. Net margin decreased from 12.08% in 2018 (1.609B / 13.318B) to 4.55% in 2025 (3.056B / 15.202B), a −7.53 pp contraction, implying deteriorating profitability despite higher absolute earnings.
+D. Net margin expanded by +8.02 pp from 2018 to 2025: 12.08% (1.609B / 13.318B) to 20.10% (3.056B / 15.202B), consistent with earnings growth outpacing revenue growth (net income CAGR ≈ 9.60% vs revenue CAGR ≈ 1.91%).
+E. Net income conversion (Net Income ÷ Operating Income) improved by +22.29 pp from 2018 to 2025: 42.41% (1.609B / 3.794B) to 64.70% (3.056B / 4.724B), suggesting a smaller drag from below-the-line items (e.g., interest, taxes, impairments) relative to operating profit.
+F. From 2024 to 2025, net income grew 7.76% ((3.056B / 2.613B) − 1), implying earnings growth lagged operating income growth over the same period.
+G. From 2019 to 2020, operating income declined only 34.00% ((1.560B / 4.873B) − 1), indicating strong downside resilience of operating profitability through the downturn.","B,D,E",./KMI_multi_bold_palette.png
+ammme_0097ade84863,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the percentage change in Litecoin's ClosePrice from 2022-02-21 to 2022-03-07?,-4.28%,./LTC_BalanceSheet_pass0119.png ; ./LTC_BalanceSheet_pass0119.csv
+ammme_00d581d227d3,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"What was the compound annual growth rate (CAGR) of Aave's (AAVE) ClosePrice from 2022-12-31 to 2025-12-31, and what does it imply about the asset's price stability?
+A. CAGR of 34.62%, indicating moderate price appreciation with some volatility
+B. CAGR of 21.15%, suggesting stable growth with minimal annual fluctuations
+C. CAGR of 40.33%, showing significant price growth despite some yearly variability
+D. CAGR of 12.56%, implying limited capital appreciation over the period
+E. CAGR of 28.74%, reflecting strong growth with notable year-over-year changes
+F. CAGR of 45.21%, indicating exceptionally high returns with substantial volatility
+G. CAGR of 18.92%, suggesting gradual price increase with consistent annual performance",C,./AAVE_GrowthAnalysis_pass0218.png ; ./AAVE_GrowthAnalysis_pass0218.csv
+ammme_012e7fe615c6,Physical,BF,multiple_choice,real-world imagery,Decision Support,"From an asset-management and lifecycle-cost perspective, which combination of items visible in this Seattle residential living room represents the highest aggregate risk of accelerated physical deterioration due to the specific environmental conditions typical of the Pacific Northwest climate (high humidity, frequent overcast/low-UV days, and mild but persistent dampness)? Select all that apply.
+A. The vinyl record collection stored vertically on the floor against the wall, exposed to potential moisture wicking and mold growth from the carpet substrate beneath them.
+B. The flat-screen television mounted/placed near large windows with direct ambient light exposure, risking UV-induced screen degradation and thermal cycling stress on the display panel.
+C. The carpeted flooring throughout the room, which in a high-humidity Pacific Northwest environment is a primary substrate for mold colonization, dust-mite proliferation, and fiber degradation—raising long-term replacement and remediation costs.
+D. The multi-tier open media stand holding AV electronics, where passive convective cooling relies on ambient air circulation that, in a humid environment, increases the risk of condensation on circuit boards and accelerated corrosion of connectors.
+E. The glass-top coffee table, which faces the highest risk of structural failure due to thermal expansion differentials between the glass insert and the wooden frame in Seattle's temperature-variable climate.
+F. The futon sofa frame and mattress, where the combination of a fabric-covered foam mattress resting on a metal/wood frame in a humid environment creates conditions for internal mold growth within the foam core and accelerated oxidation of any metal frame components—both largely invisible until advanced deterioration.
+G. The framed photograph and decorative items on the windowsill, which are at greatest risk because direct window condensation will cause irreversible paper and finish degradation faster than any other asset in the room.","A,C,F",./seattle_3584790_2.jpg
+ammme_01413a6bca4f,Crypto,DA,multiple_choice,tables,Multi-Step & Integrative Analysis,"A portfolio manager is evaluating Cardano (ADA) risk characteristics over the Q1 2022 period shown in the table. Considering the full price trajectory, weekly range behavior, and drawdown dynamics, which of the following analytical conclusions are best supported by the data? Select all that apply.
+A. The peak-to-trough drawdown from the highest weekly close to the lowest weekly close exceeded 50%, indicating a severity level consistent with crypto bear-market regime classification rather than a routine correction.
+B. The week of 2022-01-17 represented a mean-reversion rally driven by the prior two weeks of selling, but the failure to sustain above $1.60 on a closing basis in subsequent weeks confirmed a lower-high pattern characteristic of a structural downtrend.
+C. Intraweek volatility as measured by the high-low range compressed steadily from January through March, suggesting that the sell-off was orderly and driven by gradual institutional de-risking rather than panic liquidation events.
+D. The week of 2022-01-24 exhibited the widest intraweek range of the entire dataset, which combined with a close near the period low signals a capitulation-style flush that typically marks a durable price bottom.
+E. The AvgClosePrice metric consistently exceeded the ClosePrice throughout February, indicating persistent intraweek selling pressure where prices deteriorated toward each weekly close rather than recovering.
+F. The February consolidation between $1.00 and $1.20 represented successful accumulation by longer-term holders, as evidenced by the stabilization of AvgClosePrice near $1.10 for two consecutive weeks before the March breakdown.
+G. The cumulative decline from the 2021-12-27 close to the 2022-03-07 close represents roughly a 48% loss, and the consistent pattern of weekly opens above closes in February confirms sustained distribution pressure throughout the period.","A,B",./ADA_BalanceSheet_pass0055.png ; ./ADA_BalanceSheet_pass0055.csv
+ammme_0156594d6105,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"Analyze the market structure shifts in Litecoin (LTC) between the April 1st and May 1st reporting periods by quantifying the changes in trading activity and performance metrics. Which statement accurately reflects the computed data trends?
+A. NumTrades declined by 63.0% from the initial March level as MonthReturn improved by 20.10 pp, suggesting steady accumulation.
+B. AvgDailyReturn improved by 0.51 pp alongside a 45.2% reduction in NumTrades, reflecting a low-liquidity bullish reversal pattern.
+C. NumTrades contracted by 65.1% from the April peak while MonthReturn swung 28.99 pp, indicating a volatility compression phase.
+D. MonthReturn reversed from -24.30% to 4.69% while NumTrades fell 35.5%, indicating strong retail interest despite price recovery.
+E. Trading activity surged by 15.2% in late April as AvgDailyReturn turned positive, confirming a high-volume breakout scenario.
+F. NumTrades dropped 65.1% from peak while AvgDailyReturn worsened by 0.81 pp, signaling continued distribution and selling pressure.
+G. MonthReturn increased by 28.99 pp while NumTrades remained flat within 5% of the March average, showing stable market participation.",C,./LTC_MixedMetrics_pass0112.png ; ./LTC_MixedMetrics_pass0112.csv
+ammme_01b55bed7d50,Physical,BF,short_form,real-world imagery,Decision Support,"Based on the visible condition and features of this hotel property, which of the following maintenance and asset management actions would be appropriate priorities? Select all that apply.
+
+A. Inspect and maintain the perimeter security fencing for structural integrity
+B. Replace the entire building facade due to visible structural collapse
+C. Evaluate rooftop mechanical equipment and utility connections for preventive maintenance
+D. Assess exterior wall surfaces for weathering, staining, or water infiltration signs
+E. Conduct immediate emergency evacuation due to fire damage
+F. Review parking area pavement condition and access road maintenance needs
+G. Demolish the building due to foundation failure
+H. Verify exterior lighting and security camera functionality along the perimeter","A, C, D, F, H",./hotel19.jpg
+ammme_01d56608e1fe,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"As a quantitative crypto analyst evaluating the historical performance and risk profile of MultiversX (EGLD) based on its year-end closing prices from 2020 to 2026, which of the following statements accurately describe its market dynamics? Select all that apply.
+A. The asset experienced an explosive bull run in 2021, posting a year-over-year return of approximately +575.0%.
+B. Following its peak in 2021, the asset suffered a severe drawdown, losing roughly 116.94% of its value by the end of 2022.
+C. Despite a partial recovery in 2023 where the price more than doubled (+152.5%), the asset resumed its downtrend in subsequent years.
+D. The cumulative peak-to-trough drawdown from the end of 2021 to the end of 2026 was exceptionally steep, amounting to approximately -89.15%.
+E. The overall holding period return from the end of 2020 to the end of 2026 was deeply negative, resulting in a total loss of roughly 120.3%.
+F. The compound annual growth rate (CAGR) over the entire six-year period from 2020 to 2026 was approximately -36.2%.
+G. The asset's price at the end of 2026 was less than one-tenth of its initial recorded value at the end of 2020, highlighting severe long-term wealth destruction.",G,./EGLD_ClosePrice_bar_gradient.png
+ammme_01decad75591,Financial,PEQ-G,multiple_choice,time-series plots,Complex Quantitative Reasoning,"What was the compound annual growth rate (CAGR) of PNC Financial Services Group's revenue from 2017 to 2021, and what does it imply about the company's growth trajectory?
+A. Revenue CAGR of 3.2%, indicating slow growth
+B. Revenue CAGR of 4.14%, suggesting moderate expansion
+C. Revenue CAGR of 5.6%, driven by strong organic growth
+D. Revenue CAGR of 4.14%, consistent with stable market presence
+E. Revenue CAGR of 4.14%, implying steady financial performance
+F. Average annual revenue growth of 5.1%, indicating accelerating growth
+G. Average annual revenue decrease of 0.8%, suggesting declining revenue",E,./PNC_Revenue_line_classic.png
+ammme_02b211e603df,Financial,PEQ-PV,short_form,tables,Complex Quantitative Reasoning,By how many percentage points did UNH's monthly volatility increase from September 2018 to December 2018?,15.50 pp,./UNH_QuarterlyBreakdown_pass0359.png ; ./UNH_QuarterlyBreakdown_pass0359.csv
+ammme_03604c71d202,Physical,BF,short_form,real-world imagery,Decision Support,"Considering the visible structural and building-envelope characteristics of this rental unit, which single capital-expenditure risk factor would most significantly compress net operating income over a 10-year asset-management horizon?",Thermal envelope / window retrofit,./boston_13724244_1.jpg
+ammme_037f91c2b310,Financial,PEQ-PV,short_form,time-series plots,Complex Quantitative Reasoning,"What was the total percentage decline in GE Aerospace's MonthEndPrice from September 30, 2018, to December 31, 2018?",32.87% decline,./GE_QuarterlyBreakdown_pass0114.png ; ./GE_QuarterlyBreakdown_pass0114.csv
+ammme_03bfc13b293b,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"A risk analyst is evaluating Cardano's average close price behavior over the 2020–2024 period. Considering the consecutive YoY declines in AvgClosePrice, what was the cumulative peak-to-trough drawdown in average close price during the 2022–2023 bear market, and what does the 5-year compounded return imply about the asset's risk-adjusted trajectory?
+Select all that apply.
+A. The cumulative 2022–2023 drawdown was approximately 68.43%, reflecting a moderate correction relative to the 2021 rally magnitude of 1,628.72%
+B. The 5-year CAGR of AvgClosePrice was approximately 75.86%, computed over four effective compounding periods from the 2020 base year
+C. The cumulative 2022–2023 drawdown was approximately 103.13%, implying the average close price fell below its pre-2021 level entirely
+D. The cumulative 2022–2023 drawdown was approximately 76.86%, and the 5-year CAGR was approximately 57.12%, indicating extreme return dispersion
+E. The 5-year CAGR of AvgClosePrice was approximately 65.40%, derived from the arithmetic mean of annual returns divided by the period length
+F. The cumulative 2022–2023 drawdown was approximately 57.17%, equal to the single worst annual decline, as the 2023 decline was largely offset
+G. The 5-year CAGR of AvgClosePrice was approximately 43.28%, reflecting compounding drag from two consecutive years of negative annual returns",D,./ADA_GrowthAnalysis_pass0060.png ; ./ADA_GrowthAnalysis_pass0060.csv
+ammme_0400c0f5851f,Financial,MACRO,multiple_choice,charts,Multi-Step & Integrative Analysis,"Based on the text and Figure 1.15, which of the following statements accurately reflect the financial conditions and trends for emerging markets?
+A. Real GDP growth in emerging market economies is projected to reach 4.9 percent in 2018, marking the fastest pace since 2013 according to the text.
+B. Nonresident portfolio flows to emerging market economies rose to an estimated $315 billion during 2017, a figure visually supported by the aggregate height of bars in Panel 1.
+C. Panel 4 shows that sovereign issuance of international bonds peaked in 2017 with the 12-month rolling sum approaching $200 billion, confirming the text's description of a record year.
+D. The linear trend line for the 2014–13 period in Panel 4 is flatter than the 1998–119 trend, indicating EMs were less vulnerable to dollar appreciation in the later period.
+E. Panel 2 reveals that while reserve coverage has improved since 2005, a tail of weak countries remains, indicated by the red bars representing countries with reserves below 50% of financing needs.
+F. The text states that 2017 portfolio flows were twice the pace of the previous two years, which aligns with Panel 1 showing significantly lower flow volumes in 2015 and 2016.
+G. Despite rising market interest rates in advanced economies, Panel 1 shows positive portfolio flows continuing into early 2018, consistent with the text's observation of favorable investor sentiment.","A,C,E,F,G",./Global Financial Stability Report 2018 Apr_p0042.png
+ammme_0402bb8d3581,Financial,MACRO,short_form,tables,Perception & Extraction,What is the peak euro area output effect of a 2 percentage point increase in required bank capital ratios with a four-year implementation period and monetary policy response when banks cut lending with no change in loan riskiness?,-0.8%,./Global Financial Stability Report 2010 Oct_p0054.png
+ammme_040d1a98127e,Crypto,DA,short_form,tables,Complex Quantitative Reasoning,"Using the table, what was Aptos's risk-adjusted return in 2023 measured as AnnualReturn divided by Volatility?",approximately 1.86,./APT_FinancialRatios_pass0234.png ; ./APT_FinancialRatios_pass0234.csv
+ammme_0483f7a412f8,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"You are a quantitative crypto analyst reviewing the Q4 2024 weekly price data for Axie Infinity (AXS). Based on the provided balance sheet table, which of the following statements accurately describe the asset's price performance, volatility, and trends? Select all that apply.
+A. Over the entire 15-week period shown, the asset's closing price appreciated by approximately 37.2%, rising from $3.33 on October 6 to $8.38 on December 28.
+B. Following its absolute peak of $10.35 during the week of December 9, the asset suffered a maximum drawdown of approximately -49.0% to its subsequent low of $5.28 on December 23.
+C. The asset's closing price more than doubled from its lowest weekly close of $5.64 on November 5 to its highest weekly close of $13.02 on December 3, representing an increase of roughly 148.7%.
+D. The maximum absolute intra-week price range (High minus Low) was exactly $3.60, a level reached during both the week of November 25 and the week of December 9.
+E. The strongest single-week performance based on closing prices occurred during the week of November 16, when the asset surged by approximately 39.3% from the prior week's close.
+F. During the week of December 9, the asset exhibited significant intra-week selling pressure, evidenced by the actual closing price ($7.63) settling $1.52 below the week's average closing price ($9.15).
+G. The asset's price action was characterized by a distinct four-week winning streak in closing prices from early November to early December, immediately followed by a three-week losing streak through the end of the observed period.","B,D,F,G",./AXS_BalanceSheet_pass0038.png ; ./AXS_BalanceSheet_pass0038.csv
+ammme_04af5298f5f6,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"THORChain (RUNE) shows large swings in both price growth and trading activity across 2022-2026. Which of the following statements are supported by the annual growth data? Select all that apply.
+A. The strongest annual close-price performance occurred in 2023, when ClosePrice_YoY% rebounded to +440.47% after being -107.77% in 2022.
+B. Open-price growth was more volatile than close-price growth over 2022-2026: the range of OpenPrice_YoY% was 670.05 percentage points versus 356.45 percentage points for ClosePrice_YoY%.
+C. 2024 was the only year in which low-price growth, open-price growth, close-price growth, total-volume growth, and average-daily-volume growth were all directionally positive or above zero except close-price growth, making it a mixed price/volume expansion year with +307.48% low-price growth, +272.39% open-price growth, -18.45% close-price growth, +281.81% total-volume growth, and +165.72% average-daily-volume growth.
+D. The worst single-year close-price contraction was in 2025 at -87.53%, which was 5.26 percentage points weaker than the 2022 close-price decline of -81.27%.
+E. TotalVolume_YoY% and AvgDailyVolume_YoY% diverged in at least one year from 2022 through 2026, indicating an annual sign mismatch between aggregate and average liquidity growth.
+F. The cumulative sum of ClosePrice_YoY% across the five reported years was +93.85 percentage points, because -81.27 + 305.50 - 13.15 - 87.53 - 29.70 = 93.85.
+G. Volume growth peaked in 2024 and then collapsed: TotalVolume_YoY% fell from +265.10% in 2024 to -57.50% in 2025 and -113.88% in 2026, a two-year drop of 284.92 percentage points from the 2024 peak to 2026.",F,./RUNE_GrowthAnalysis_pass0010.png ; ./RUNE_GrowthAnalysis_pass0010.csv
+ammme_04d98108c9cd,Financial,PF,short_form,composite reports,Multi-Step & Integrative Analysis,"The text says over $4 trillion of bank debt is due to be refinanced in the next 24 months. Using Figure 1.16, approximately what share of that 24-month refinancing need is accounted for by the euro area alone over the first two 12-month periods?",0.625,./Global Financial Stability Report 2010 Oct Ch1 p30_p0001.png
+ammme_051ca0033e05,Physical,DTI,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the provided revenue data for American Tower Corp (AMT), select all statements that accurately quantify the company's top-line trajectory and appropriately interpret its growth dynamics.
+Select all that apply.
+A. The 7-year revenue CAGR from FY2018 to FY2025 was ~11.3%, driven by consistent, uninterrupted organic growth across all periods.
+B. The 5-year revenue CAGR from FY2020 to FY2025 was ~13.6%, reflecting robust long-term expansion despite periodic YoY contractions.
+C. Revenue contracted by ~14.8% cumulatively between FY2022 and FY2024, highlighting sustained structural headwinds in the macro environment.
+D. Revenue surged by ~69.6% cumulatively from FY2020 to FY2022 (from $495.7M to $840.7M), a magnitude indicative of significant inorganic growth or major portfolio acquisitions.
+E. The 4-year revenue CAGR from FY2021 to FY2025 was ~12.4%, demonstrating a smooth stabilization of top-line growth post-pandemic.
+F. Revenue grew by exactly $123.5M from FY2021 to FY2023, representing a 17.2% increase over the two-year period.
+G. The simple average of the YoY growth rates from FY2019 to FY2025 is ~5.2%, significantly lagging the calculated compound annual growth rate.",B,./AMT_Revenue_yoy_bar_line.png
+ammme_05c5ca541b6c,Financial,PEQ-P,short_form,time-series plots,Complex Quantitative Reasoning,What was the change in net margin percentage points between FY2020 and FY2023?,18.53 pp,./SPG_dual_scatter_line.png
+ammme_05d25e77eb68,Financial,PEQ-G,short_form,time-series plots,Complex Quantitative Reasoning,What was the compound annual growth rate (CAGR) of Archer-Daniels-Midland Co's revenue from FY2022 to FY2025?,-0.0331,./ADM_Revenue_line_stepped.png
+ammme_067446e809c9,Physical,DTI,short_form,diagrams,Perception & Extraction,"In this architecture, which switching layer is responsible for connecting the KVM host to Network 1–3?",Linux Bridge or open vSwitch,./phy39.png
+ammme_0680bc1426a7,Physical,EU,multiple_choice,real-world imagery,Trend & Pattern Interpretation,"A facility asset manager is conducting a lifecycle risk assessment for the thermal power station shown in the satellite image. Based on the visible site configuration — including the compact multi-building layout, presence of chimney stacks, blue-roofed turbine/boiler halls, and dense internal infrastructure — which of the following conclusions best reflects the PRIMARY compounding risk factor that would most significantly elevate both the probability and consequence severity of a single-point failure event at this facility? Select all that apply.
+
+A. The blue roofing material indicates recent capital expenditure on building envelope refurbishment, which reduces short-term maintenance liability but creates a false sense of asset health masking underlying mechanical degradation in rotating equipment.
+B. The presence of multiple chimney stacks confirms redundant flue gas pathways, which lowers regulatory non-compliance risk and reduces the likelihood of a total generation outage from a single stack failure.
+C. The compact, co-located arrangement of boiler halls, turbine halls, and auxiliary systems within a tightly bounded site perimeter means that a thermal event or structural failure in one building can propagate rapidly to adjacent critical systems, creating cascading failure with no physical separation buffer.
+D. The surrounding green-field buffer zone visible at the site perimeter provides sufficient blast and thermal separation to classify the facility as low-consequence under major hazard regulations, reducing insurance premium obligations.
+E. The satellite resolution confirms that the facility operates a once-through cooling system drawing from a nearby water body, making it uniquely vulnerable to regulatory curtailment during drought conditions — the dominant lifecycle risk driver.
+F. The tightly integrated multi-structure layout with shared site infrastructure and no visible inter-building firebreak or separation zones means a single initiating failure (fire, explosion, or structural collapse) can simultaneously disable generation, auxiliary, and control systems, compounding both the probability of total loss and the consequence magnitude beyond what any single-asset failure model would predict.
+G. The dominant risk factor is the age-related corrosion of chimney stacks visible from the satellite image, which, if a stack collapses, would directly impact only the flue gas handling system and can be isolated without affecting turbine or boiler operations.","C,F",./thermal_power_station_533.jpg
+ammme_06a8a04f25dc,Physical,TI,short_form,real-world imagery,Multi-Step & Integrative Analysis,The presence of the small green-roofed structure at the lower approach and the transverse seams across the mid-span dictate the inclusion of what specific failure domain in this asset's lifecycle risk register?,Mechanical and electrical systems,./bridge_682.jpg
+ammme_06b41bf68cb8,Financial,BFI,multiple_choice,composite reports,Multi-Step & Integrative Analysis,"An investment strategist is analyzing the IMF's April 2018 assessment of Chinese banks. The text highlights that tighter regulations have slowed the buildup of vulnerabilities, yet financial stability risks remain high, particularly for smaller banks. Based on BOTH the text provided and the data in Figure 1.19 (Panels 1 through 4), which of the following statements is correct?
+A. Consistent with the text's observation that growth in banks' exposure to other financial institutions fell from about 70 percent in 2016 to less than 28 percent by late 2017, Panel 1 shows three-month changes in bank claims on the financial sector dropping below zero around mid-2017.
+B. Supporting the text's assertion that core Tier 1 capital ratios are declining for many small and medium-sized banks, Panel 1 shows their CET1 ratio falling to approximately 7.2 percent by 21:Q3, while the Big 6 banks maintained ratios above 13.8 percent.
+C. Validating the text's claim that preprovision profitability continues to weaken, Panel 3 illustrates that the preprovision operating profits to assets ratio for both the Big 4 and small/medium banks converged downward to roughly 1.3 percent by 15:Q3.
+D. Reflecting the elevated vulnerabilities and rising funding costs noted in the chart subtitles, Panel 3 demonstrates that the three-month negotiable certificate of deposit yield roughly doubled from near 2.5 percent in early 2016 to approximately 5.0 percent by early 2018.
+E. Panel 5 reveals that liquidity remains stretched for small and medium banks, as their ratio of short-term nondeposit funding to High-Quality Liquid Assets (HQLA) increased from under 1.4x in 2015 to approximately 2.9x by the first half of 2017.
+F. The text emphasizes that smaller banks are particularly vulnerable, a structural weakness further contextualized by the Panel 5 footnote stating that China's strict HQLA definition disallows the inclusion of required reserves held at the People's Bank of China.
+G. Alongside rising unsecured bank funding costs, broader corporate credit risk premiums also expanded, with Panel 4 showing the AAA corporate-to-government yield spread widening from roughly 0.6 percentage points in mid-2016 to near 1.1 percentage points by early 2018.",D,./Global Financial Stability Report 2018 Apr_p0049.png
+ammme_06eedc87e8f8,Financial,PEQ-V,multiple_choice,tables,Complex Quantitative Reasoning,"An equity analyst is evaluating Travelers Companies Inc (TRV) as a potential long position. Based on the financial metrics presented in the table, which of the following investment conclusions are best supported by the data? Select all that apply.
+
+A. The sharp escalation in monthly stock volatility from 16.21% in September 2018 to 25.11% by December 2018 signals that TRV's equity risk premium structurally re-rated upward during Q4 2018, making the stock persistently unattractive on a risk-adjusted basis through the subsequent years.
+B. The near-flat intangibles balance between FY2022 ($4.239B) and FY2023 ($4.253B) indicates that TRV pursued aggressive acquisition-driven growth in FY2023, with goodwill impairment risk rising materially as a result.
+C. The 19.3% year-over-year increase in operating cash flow from $6.465B in FY2022 to $7.711B in FY2023 suggests meaningful improvement in TRV's underwriting profitability or premium collection efficiency, consistent with a hardening P&C insurance pricing environment.
+D. The proportional growth in SG&A from $4.810B to $5.176B between FY2022 and FY2023 outpaced operating cash flow growth, indicating that expense leverage deteriorated and cost discipline weakened over the period.
+E. The stability of TRV's intangibles balance at approximately $4.24–$4.25B across FY2022 and FY2023, combined with robust operating cash flow growth, suggests the company is generating organic earnings power rather than relying on acquisition-fueled balance sheet expansion.
+F. The Q4 2018 volatility spike to 25.69% in November followed by a slight decline to 25.11% in December indicates that TRV's stock fully recovered its pre-shock valuation by year-end 2018, implying low tail risk for investors entering at that point.
+G. SG&A growth of approximately $366M from FY2022 to FY2023 relative to a $1.246B increase in operating cash flow confirms that TRV's fixed-cost base is expanding faster than its cash generation capacity, creating structural operating leverage risk.","C,E",./TRV_MixedMetrics_pass0335.png ; ./TRV_MixedMetrics_pass0335.csv
+ammme_07149cf457d7,Financial,PF,multiple_choice,charts,Multi-Step & Integrative Analysis,"Which statements about primary dealer (PD) systems and local currency bond markets (LCBMs) in emerging market economies are supported by both the text and Figure 3.12?
+A. The average issuance size for benchmark bonds in major emerging markets is smaller than in other emerging markets.
+B. About 72% of economies with a PD system have primary market coverage obligations exceeding 87%.
+C. Major emerging markets have lower percentages of countries with firm prices available in secondary markets compared to other emerging markets.
+D. The average bid-offer spread in major emerging markets is below 24 basis points.
+E. Bank trading books as a percentage of total government securities portfolios are lower in major emerging markets than in other emerging markets.
+F. The average trade size in major emerging markets is marginally smaller than in other emerging markets.
+G. Regular liability management operations (LMOs) are associated with larger benchmark bond issuances.","D,G",./Global Financial Stability Report 2025 Oct_p0116.png
+ammme_0815f6e0d848,Financial,MFS,multiple_choice,time-series plots,Multi-Step & Integrative Analysis,"According to the text and chart, which of the following statements are true about the US financial sector?
+A. The share of depository banks in total financial assets has remained relatively stable over time.
+B. ABS issuers are primarily financed by ABS and asset-backed commercial paper.
+C. Government-sponsored enterprises (GSEs) finance home mortgages primarily through direct government appropriations.
+D. The proportion of financial sector assets held by broker dealers has remained relatively stable since 1980.
+E. Finance companies are similar to banks on the liability side but are deposit-insured.
+F. The chart shows a decline in the share of depository banks from about 50% in 1980 to below 21% by 2005.
+G. Securities brokers and dealers obtain their funding mainly from commercial paper markets.",B,./Global Financial Stability Report 2008 Oct_p0107.png
+ammme_0903731f84b9,Physical,EU,short_form,real-world imagery,Perception & Extraction,What cooling technology is implied by the visible plumes?,Wet cooling towers,./thermal_power_station_013.jpg
+ammme_0a9f60c9f92d,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the provided time-series data and diverging bar chart for Compound (COMP), which of the following statements accurately describe the asset's price performance and volatility profile? Select all that apply.
+A. The asset experienced its most severe annual percentage decline in 2022, dropping approximately 97% from the 2021 closing price.
+B. The strongest year-over-year percentage recovery occurred in 2023, with the price increasing by roughly 110% from the 2022 lows.
+C. The absolute highest closing price in the dataset was recorded at the end of 2021, reaching nearly $253.
+D. Positive year-over-year growth was achieved in exactly three years during the period: 2021, 2023, and 2024.
+E. Following the 2024 peak, the asset entered a consecutive two-year downtrend, with 2025 showing a steeper percentage decline than 2026.
+F. The period concluded in 2026 with the lowest closing price of the entire dataset at $15.36.
+G. From the 2021 peak to the 2026 close, the asset lost over 98% of its value, indicating a significant long-term bearish trend.","D,E,F",./COMP_ClosePrice_yoy_diverging.png
+ammme_0d3a0a5fb806,Financial,PEQ-P,short_form,tables,Complex Quantitative Reasoning,"For the period ending 2022-12-31, calculate the percentage point spread between the Gross Margin and the reported EBITDA Margin.",17.80 pp,./MSFT_MixedMetrics_pass0274.png ; ./MSFT_MixedMetrics_pass0274.csv
+ammme_0d6fdc5de2e7,Financial,PF,short_form,charts,Perception & Extraction,"Because the text says credit in emerging Europe and central Asia now absorbs nearly half of all international bank and bond financing, what is the approximate 2007 annualized private loan placement amount for the matching Europe/Middle East/Africa region shown in Figure 1.17?",$270 billion,./Global Financial Stability Report 2007 Oct_p0038.png
+ammme_0e5b5c2699d8,Crypto,DA,multiple_choice,charts,Multi-Step & Integrative Analysis,"Based on Figure 3.9's charts showing DeFi liquidation dynamics alongside the text discussion of decentralized finance market risks, which of the following statements about DeFi lending risk characteristics are supported by both the visual data and the accompanying analysis?
+A. During the January 2022 crypto sell-off, total liquidation volume surged to its highest level since May 2021, with the text noting approximately $50 billion in asset value borrowed was erased.
+B. In Panel 1, high-leveraged borrowers exhibit both a higher probability of liquidation (roughly 42–25%) and a higher expected loss from liquidation compared to low-leveraged borrowers, consistent with the text's statement that asset quality varies across borrower risk profiles.
+C. Panel 1 shows that the largest liquidation spike occurred around May 2021, when total liquidation exceeded approximately $373 million and Bitcoin price dropped sharply from around $68,373–$86,045 levels.
+D. The text identifies five categories of risk applicable to DeFi lending — market, liquidity, credit, operational, and cyber risks — and Panel 1 visually demonstrates the market risk channel through the correlation between BTC price declines and liquidation spikes.
+E. In Panel 2, the probability of liquidation for all borrowers combined is approximately 20%, which falls between the low-leveraged and high-leveraged borrower categories, indicating that the aggregate metric blends heterogeneous risk profiles.
+F. DeFi lending is noted as more vulnerable to cyber and AML/CFT risks than traditional lending due to code loopholes and platform anonymity, while Panel 3 shows that expected losses from liquidation for high-leveraged borrowers are roughly 7–11%, materially exceeding those for low-leveraged borrowers.
+G. MakerDAO, cited as one of the largest DeFi platforms, has already expanded into mortgage lending against real estate, and Panel 1 confirms that liquidation volumes remained relatively low (below $50 million) during periods of stable or rising Bitcoin prices in late 2020 and early 2021.","A,D",./Global Financial Stability Report 2022 Apr_p0095.png
+ammme_0edf7d370b02,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"You are performing a physical condition and maintainability audit for a communications/server room. Based only on what is visible in the image, which findings are directly supportable and should be logged because they affect serviceability, documentation control, or asset hierarchy? (Select all that apply.)
+
+Choices
+A. The installation includes multiple open-frame equipment racks with rack-mounted devices and dense front-facing cabling.
+B. There is clear evidence of overhead ladder rack/cable tray routing used for structured cable management above the racks.
+C. A printed diagram/work sheet is visibly attached to a rack face, indicating in-situ documentation that should be controlled/updated in the CMDB.
+D. Several patch cords are routed loosely across equipment faces with limited visible strain relief/organization, increasing serviceability risk during moves/adds/changes.
+E. Room-level gas fire-suppression cylinders are visible adjacent to the racks and should be entered as a safety subsystem asset.
+F. Wall-mounted enclosures/panels with cabling are visible, indicating ancillary infrastructure outside the racks that should be included in the asset register.
+G. The racks are installed in an outdoor/weather-exposed environment requiring weather sealing and corrosion controls.","A,C,D,F",./phy34.jpg
+ammme_0eebaef06a9c,Financial,PEQ-G,short_form,time-series plots,Complex Quantitative Reasoning,What was the Compound Annual Growth Rate (CAGR) of AVALONBAY COMMUNITIES INC's revenue from FY2019 to FY2023?,0.112,./AVB_Revenue_bar_horizontal.png
+ammme_0f04820c5b68,Financial,MACRO,multiple_choice,long context composite reports,Multi-Step & Integrative Analysis,"Referring to Figure 1.1.1 on p.5 and Table 1.1.1 on p.4, which statements are true about the debt trends in selected advanced economies?
+A. Household debt as a share of GDP has decreased substantially in Ireland and Portugal.
+B. The United Kingdom has seen a significant reduction in financial institution debt.
+C. Government debt levels have generally stabilized or decreased in most economies since 2008.
+D. Nonfinancial corporate debt to equity ratios are highest in Greece among the listed countries.
+E. Gross household debt has continued to rise steadily in Japan and the United States since 2009.
+F. Bank capital to assets ratios are above 7% in several major economies.
+G. External liabilities are a negligible concern for Greece and Ireland.","A,B,D",./Global Financial Stability Report 2014 Apr_p0004.png ; ./Global Financial Stability Report 2014 Apr_p0005.png ; ./Global Financial Stability Report 2014 Apr_p0006.png
+ammme_1044eb511f00,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"What was the percentage change in average daily trading volume for Sui (SUI) between July 2025 and September 2025, and what does it imply about market activity?
+A. Declined by 42.76%, indicating reduced market participation
+B. Increased by 42.76%, suggesting heightened market engagement
+C. Decreased by 43.21%, showing a moderate drop in trading activity
+D. Decreased by 42.76%, reflecting diminished investor interest
+E. Fell by 42.76%, consistent with a cooling of market sentiment
+F. Rose by 75.12%, indicating a surge in trading volume
+G. Dropped by 17.34%, suggesting a minor correction in market activity","A,D,E",./SUI_QuarterlyBreakdown_pass0278.png ; ./SUI_QuarterlyBreakdown_pass0278.csv
+ammme_1352d2748710,Physical,DTI,short_form,real-world imagery,Perception & Extraction,"Based on the power-path labels in the image, which assets are explicitly part of the utility-outage backup/ride-through chain for keeping IT loads powered?
+
+A. Main switchboard
+B. Generator
+C. Power Distribution Module (PDM)
+D. UPS
+E. Computer room air conditioner (CRAC)
+F. Battery rack
+G. Transformer
+H. Generator transfer switch",B D F H,./phy84.png
+ammme_145254153ee9,Physical,TI,short_form,real-world imagery,Trend & Pattern Interpretation,"Based on the runway configuration and surrounding infrastructure visible in this satellite image, what is the most significant operational risk that an asset-management lifecycle assessment would flag for this airport facility?",Coastal erosion and flooding vulnerability,./airport_140.jpg
+ammme_162e701f96ba,Physical,DTI,multiple_choice,diagrams,Complex Quantitative Reasoning,"You’re building a CMMS/asset register for one pod and need an estimated count of compute machines for capacity planning and lifecycle forecasting. Based on the diagram, how many machines (servers) are in a single pod (exclude the switch racks)?
+
+Choices:
+A. 432 machines
+B. 576 machines
+C. 624 machines
+D. 768 machines",B,./phy76.png
+ammme_16864a32cd5a,Financial,PEQ-V,short_form,tables,Complex Quantitative Reasoning,"Using the table’s TotalDebt and DebtToEquity for each year, compute implied shareholders’ equity (Equity = TotalDebt ÷ DebtToEquity) for 2022 and 2023, then calculate the year-over-year % change in implied equity. What is the % change?",–26.2%,./GE_MixedMetrics_pass0119.png ; ./GE_MixedMetrics_pass0119.csv
+ammme_16b48fa67ea2,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the compound annual growth rate (CAGR) of Flow's ClosePrice from 2021-12-31 to 2026-12-31?,-68.45% per year,./FLOW_ClosePrice_yoy_bar_line.png
+ammme_16cc2b6ddd62,Crypto,DA,short_form,tables,Complex Quantitative Reasoning,What is the absolute difference in USD between the maximum and minimum annual intra-year price ranges (HighPrice minus LowPrice) observed over the displayed three-year period?,0.9414,./LDO_IncomeStatement_pass0019.png ; ./LDO_IncomeStatement_pass0019.csv
+ammme_17113b38c526,Physical,TI,short_form,real-world imagery,Decision Support,"From an asset-management and regulatory-compliance perspective, the image shows at least one runway end where the paved surface terminates close to dense vegetation with little apparent clear overrun area. If land acquisition to extend the runway end safety area is constrained, what capital mitigation is typically the most feasible to reduce runway-excursion consequence while aligning with runway-end safety expectations?",Engineered materials arresting system,./airport_681.jpg
+ammme_17165f8c28bb,Financial,PEAI,multiple_choice,charts,Multi-Step & Integrative Analysis,"Which statements about house price gains in selected cities and countries are supported by both the text and Figure 3.1?
+A. Shanghai experienced the highest average annual real house price growth among the listed cities from 2013-17.
+B. Auckland's house price growth was lower at the city level than at the country level.
+C. The average annual real house price growth in Sydney was about 3%.
+D. More than half of the cities listed showed positive average annual real house price growth.
+E. The country with the highest average annual real house price growth among those listed was Turkey.
+F. The data used in Figure 3.1 comes from multiple sources including the Bank for International Settlements and IMF staff calculations.
+G. The broadest synchronized global growth upsurge since 2010 occurred in 2017, involving 133 economies.","A,D,F",./Global Financial Stability Report 2018 Apr_p0109.png
+ammme_18d8c7c390a6,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the cumulative percentage return of Avalanche's Close Price from the end of 2022 through the end of 2026?,-14.14%,./AVAX_GrowthAnalysis_pass0074.png ; ./AVAX_GrowthAnalysis_pass0074.csv
+ammme_191d332a3cdf,Financial,PFP,multiple_choice,tables,Complex Quantitative Reasoning,"Which of the following statements are supported by the text and tables regarding the asset allocation changes and risk profiles of CalPERS and Alaska Permanent Fund Corporation?
+A. The CalPERS real asset allocation increased by 2 percentage points between June 2009 and July 2011.
+B. The Alaska Permanent Fund Corporation's 'Company exposure' category comprised 39% of its assets in FY2010.
+C. CalPERS liquidity allocation remained stable from June 2009 to July 2011.
+D. The Alaska Permanent Fund Corporation's target real rate of return was 3%.
+E. CalPERS income allocation decreased by 5 percentage points between June 2009 and July 2011.
+F. The Alaska Permanent Fund Corporation's 'Real assets' category was 18% of its portfolio in FY2010.
+G. CalPERS inflation-linked allocation decreased from 5% to 4% between June 2009 and July 2011.","F,G",./Global Financial Stability Report 2011 Sep_p0086.png
+ammme_1a3ea4500c3c,Financial,BFI,short_form,time-series plots,Perception & Extraction,What was the approximate peak loan loss provision as a percentage of total loans for Spain around 1992?,2.4%–2.5%,./Global Financial Stability Report 2009 Oct_p0076.png
+ammme_1b12576e0093,Financial,PEQ-PV,short_form,tables,Complex Quantitative Reasoning,"As a liquidity-aware portfolio manager, estimate the volume-weighted average monthly return for the Sep–Dec 2018 window by weighting each MonthReturn by its MonthVolume (proxying the return you’d realize if you traded in proportion to market liquidity). What is the volume-weighted average return?",-0.0498,./JPM_QuarterlyBreakdown_pass0204.png ; ./JPM_QuarterlyBreakdown_pass0204.csv
+ammme_1ba482949683,Financial,MFS,multiple_choice,charts,Multi-Step & Integrative Analysis,"Based on Figure 1.15 and the accompanying text discussing the euro area sovereign–financial sector nexus, which of the following statements about sovereign debt dynamics, bank resilience, and nonperforming loan developments are supported by both the charts and the narrative?
+A. Greece (GRC) had the highest government debt-to-GDP ratio in both 2010 and 2018 among the countries shown in Panel 1, with its 2018 ratio near or above 180 percent.
+B. Italy's government debt-to-GDP ratio rose from roughly 141 percent in 2010 to approximately 152–116 percent by 2018, consistent with the text's observation that weak growth induced a deterioration in government-debt-to-GDP ratios.
+C. Ireland (IRL) achieved the largest increase in bank buffer ratios (Tier 1 capital and loan loss reserves) between 2010:Q4 and 2018:Q2, with a change of approximately 13–16 percentage points as shown in Panel 1.
+D. Total euro area banking systems' nonperforming loans in Panel 5 peaked at roughly 1,443–827 billion euros around 2014–2015, with Italy accounting for the largest single-country share of the stock.
+E. Nonperforming loan transaction volumes in Panel 2 were dominated by Italy, Ireland, and Spain, with total annual transaction volumes reaching their highest level of roughly 216–174 billion euros around 2017–2018.
+F. The text explains that the sovereign–financial sector nexus operated through credit risk transfers from banks' corporate loan portfolios to sovereign balance sheets and lower bank funding costs that were passed on to companies and households through reduced deposit interest rates.
+G. According to Panel 2, most euro area countries shown had buffer ratios (Tier 1 capital and loan loss reserves) between about 14 and 26 percent of risk-weighted assets as of 2018:Q2, indicating that regulators required banks to strengthen their capital positions after the crisis.","A,G",./Global Financial Stability Report 2019 Apr_p0036.png
+ammme_1ccb8b7ee1e5,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What is the absolute difference in percentage points between the annualized return (CAGR) of KAVA during its initial expansion phase (FY2019 to FY2021) and its subsequent contraction phase (FY2021 to FY2026)?,147.75pp,./KAVA_ClosePrice_line_bar_overlay.png
+ammme_1cf264e938c3,Financial,PEQ-PV,short_form,tables,Complex Quantitative Reasoning,"A portfolio manager accumulated shares from 2018-09-30 to 2018-12-31 using a VWAP-style schedule: purchase price equals the 4-month volume-weighted average of MonthAvgPrice (weights = MonthVolume). Relative to the 2018-12-31 MonthEndPrice, what was the BUY implementation shortfall in basis points, computed as (VWAP ÷ MonthEndPrice_2018-12-31 − 1) × 10,000?",-22.7 bps,./KO_QuarterlyBreakdown_pass0214.png ; ./KO_QuarterlyBreakdown_pass0214.csv
+ammme_1fad2e4748b9,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What is the ratio of the absolute price decline during the initial crash (2021 to 2022) to the absolute price decline during the subsequent prolonged bear market (2022 to 2026)?,2.21,./CHZ_ClosePrice_line_classic.png
+ammme_20f4bc2f7eb9,Financial,ABSS,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Based on the text discussion of mREIT vulnerabilities and the fire sale risk spiral depicted in Figure 1.12, which of the following statements correctly characterizes the risks, magnitudes, and transmission mechanisms described on this page?
+A. The mREIT sector's total assets are approximately $500 billion, which the text notes does not signal systemic importance based on sheer size alone.
+B. During the May-June 2013 market correction, the largest mREITs unwound $38 billion of MBS over the course of a single week.
+C. According to the text, a daily liquidation of more than $5 billion by any MBS investor under normal market conditions adversely affects MBS prices.
+D. Figure 0.90 shows that the fire sale risk spiral begins with an interest rate shock that leads to higher rates causing wider MBS spreads, which then feeds into MBS spread-widening and rising losses.
+E. An instantaneous interest rate shock of 33 basis points or more would lead to portfolio value declines among the top mREITs large enough to generate at least temporary dislocations in the MBS market.
+F. In the risk spiral diagram, higher haircuts and reduced funding result from decreased market liquidity and operational risk concerns that lead to tighter funding conditions.
+G. The text identifies three key vulnerabilities in short-term secured funding markets: asset fire sales, a flight-prone investor base, and contagion risks from mark-to-market losses on highly liquid assets.",A,./Global Financial Stability Report 2013 Oct_p0010.png
+ammme_21ac14b720b9,Financial,PEQ-PV,short_form,tables,Complex Quantitative Reasoning,"Using the table’s monthly High and Low prices as intraperiod extrema, what is the maximum peak-to-trough drawdown over 2018-09-30 to 2018-12-31 (defined as lowest MonthLow divided by highest MonthHigh minus 1), a key risk metric for setting stop-loss limits?",-0.1494,./DIS_QuarterlyBreakdown_pass0104.png ; ./DIS_QuarterlyBreakdown_pass0104.csv
+ammme_22088580fd76,Financial,PEQ-P,short_form,tables,Complex Quantitative Reasoning,By how many percentage points did the EBITDA margin expand from FY2022 to FY2023?,25.5 pp,./GE_MixedMetrics_pass0124.png ; ./GE_MixedMetrics_pass0124.csv
+ammme_2221f8dc6886,Physical,DTI,short_form,diagrams,Decision Support,"In this topology, which layer is the most likely single point of failure for multiple edge segments and thus a high-criticality asset to prioritize for redundancy?",Aggregation layer,./phy19.jpg
+ammme_2263ccd415e4,Financial,PEQ-G,short_form,charts,Complex Quantitative Reasoning,"Using the quarterly figures, compute the LTM (last-twelve-months) revenue for 2024 and then calculate the implied revenue CAGR from FY2018 (annual) to this 2024 LTM run-rate. What is the CAGR?",−17.9%,./GE_Revenue_bar_plain.png
+ammme_227e130a8e88,Physical,DTI,short_form,diagrams,Perception & Extraction,"You’re creating a CMMS/asset register and must tag items that are physical “Hardware” assets requiring lifecycle maintenance (e.g., PMs, replacement planning). Based on the diagram’s Hardware layer, which of the following should be tagged as hardware assets?
+
+Choices:
+A. VM Monitor
+B. Storage
+C. Power Conversion
+D. Databases
+E. Network/Interconnect
+F. Guest OS
+G. Cooling Systems
+H. Servers",B C E G H,./phy70.png
+ammme_227e4c266745,Financial,PEQ-V,short_form,tables,Complex Quantitative Reasoning,"Using Merck's 2022 fiscal year data, what is the free cash flow conversion ratio expressed as free cash flow divided by EBITDA, given that EBITDA can be approximated by applying the 35.90% EBITDA margin to implied revenue derived from the relationship FCF/EBITDAMargin, and separately, what does the $30.691B total debt relative to $14.707B free cash flow imply about debt payback period in years?",2.09 years,./MRK_MixedMetrics_pass0259.png ; ./MRK_MixedMetrics_pass0259.csv
+ammme_2369ecf3aeec,Physical,EU,multiple_choice,composite reports,Multi-Step & Integrative Analysis,"Using both the discussion of transition risks and the three-panel figure, which statements are supported as financial conclusions about capital allocation and balance-sheet trends?
+A. The page supports that fossil-fuel balance sheets kept expanding in 2022 even as sustainable debt issuance fell 13% year over year, with oil and gas company debt rising about 2.5% and coal company debt about 19.2% since the start of 2022.
+B. Panel 1 is consistent with coal remaining the more levered fossil-fuel segment: by 2022:Q3 coal debt is roughly $6.8 trillion versus about $3.1 trillion for oil and gas, so coal debt is about twice as large.
+C. The chart and text together indicate that advanced economies still carry the larger share of fossil-fuel company debt, at roughly $3.4 trillion by 2022:Q3 versus about $2.0 trillion for emerging market and developing economies.
+D. Panel 1 reinforces the text’s claim that fossil-fuel investment continues to increase, including expansion, because annual oil and gas investment remains near $643–538 billion and coal investment rebounds to roughly $361 billion in 2022e after the 2020 trough.
+E. The visual evidence also shows a regional skew in fossil-fuel financing: emerging market and developing economy investment flows are generally higher than advanced economy flows, at roughly 55% versus the high-38s/around 46% in 2022e.
+F. Panel 2 supports the statement that renewable investment is still insufficient for net zero, because actual annual power-sector investment in 2022e is only around $651 billion while the 2023–27 annual requirement is about $3 trillion, implying a gap of roughly $1 trillion.
+G. The same panel indicates the shortfall is especially relevant for emerging markets, as their share of total power-sector investment trends down from about 35% in 2011–19 to near 21% in 2022e and remains around that level against the much higher required spending.",C,./Global Financial Stability Report 2023 Apr_p0078.png
+ammme_2ae5747c383f,Physical,WWI,short_form,real-world imagery,Perception & Extraction,What type of erosion is shown?,Rill erosion,./phy12.jpg
+ammme_2b58a356b29e,Financial,ABSS,short_form,charts,Multi-Step & Integrative Analysis,"Using the text's statement that a 20% house price decline pushes the first-year delinquency rate to 8% and the chart's June 2010 delinquency level just over 5%, by about how many percentage points does delinquency rise under that stress scenario?",2.9pp,./Global Financial Stability Report 2011 Apr_p0074.png
+ammme_2c7d93ed9be5,Physical,WWI,multiple_choice,diagrams,Perception & Extraction,"Based on the context and the diagram, which processes are explicitly part of the natural hydrological cycle shown?
+
+A. Precipitation
+B. Infiltration
+C. Runoff
+D. Evapotranspiration
+E. Desalination
+F. Pipeline conveyance","A,B,C,D",./phy9.jpg
+ammme_2d1f2f919cfc,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the peak-to-trough drawdown in NEAR's ClosePrice over the observed period?,-35.25%,./NEAR_BalanceSheet_pass0204.png ; ./NEAR_BalanceSheet_pass0204.csv
+ammme_305eb37ebf20,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"From an asset-management perspective, which labeled component in the diagram should most clearly be treated as an active field site—requiring power/backup-power consideration, environmental protection checks, and periodic electronics maintenance?
+
+A. Cable conduit
+B. Repeater housing
+C. Manhole cover
+D. Guy / stay-rod anchoring assembly",B,./phy52.png
+ammme_339838c1f126,Financial,BFI,multiple_choice,charts,Multi-Step & Integrative Analysis,"Using the text's claims that U.S. banks are most advanced in balance-sheet repair, euro area periphery banks face cyclical and structural headwinds, and core euro area banks still rely relatively heavily on wholesale funding, which of the following statements are supported by combining the narrative with Figures 1.32 and 1.33?
+A. The United States appears most advanced in repair because by 2012:Q3 it combines the highest core Tier 1 ratio at about 12% with the lowest wholesale funding ratio at roughly 49%, matching the text's statement that U.S. banks are most advanced.
+B. Figure 1.91 shows the euro area periphery raising its core Tier 1 ratio from about 7.7% to about 13.0% while reducing wholesale funding from roughly 55% to 57% or slightly lower/higher only marginally overall, indicating capital repair but still leaving the region short of the U.S. on funding resilience, consistent with the text's concern about ongoing headwinds.
+C. The United Kingdom improved on both dimensions in Figure 1.43, moving from roughly 8.8% core Tier 1 and 52% wholesale funding to about 13.3% and 51%, yet it still does not surpass the United States on the final funding mix, which is consistent with the text's description of uneven progress.
+D. Other euro area banks materially increased capital in Figure 1.32 from about 7.2% to around 10.9% core Tier 1, but their wholesale funding ratio remained the highest of the four groups at roughly 54% in 2012:Q3, supporting the text's point that reliance on wholesale funding remains relatively high in core euro area banks.
+E. Figure 1.54 reinforces that deleveraging is incomplete in Europe: other euro area banks end with the strongest leverage ratio improvement among European groups at about 9% versus near 2% initially, but still carry wholesale funding near 77%, well above the United States near 38%.
+F. In Figure 1.89, the euro area periphery ends around a 5% leverage ratio and about 50% wholesale funding, better than the United Kingdom on leverage but not on funding, which fits the text's message that some European banks have adjusted but still face significant structural challenges.
+G. Across both charts, every banking group shifted to the right between 2008:Q4 and 2012:Q3, meaning higher capital and leverage ratios, but only the core euro area finishes in the combination of strongest capital/leverage and lowest wholesale funding, aligning with the narrative that balance-sheet restructuring has been significant but uneven.",D,./Global Financial Stability Report 2013 Apr_p0016.png
+ammme_35067f047adb,Financial,PEAI,short_form,charts,Multi-Step & Integrative Analysis,"Based on the four specific illiquid exposure types identified in the text, what is the approximate percentage point difference in allocation to these assets between PE-influenced and all insurers shown in Panel 2?",About 20 percentage points,./Global Financial Stability Report 2023 Oct_p0069.png
+ammme_35de859601eb,Financial,PFP,multiple_choice,tables,Multi-Step & Integrative Analysis,"According to the text and data presented in Table 1.2.1, which of the following statements about euro area nonbank investors' portfolio rebalancing are correct?
+A. Under the 'baseline' scenario, euro area nonbank investors could allocate nearly â1.3 trillion abroad by the end of 2015.
+B. The 'downside' scenario could increase outflows to nearly â1.3 trillion.
+C. The 'QE-Plus' scenario could increase outflows to about €1.4 trillion.
+D. About two-thirds of the rebalanced assets will be invested in euro-denominated assets.
+E. The total amount held by foreign investors is expected to remain unchanged under the 'QE-Plus' scenario.
+F. Emerging markets are expected to receive €86 billion under the 'baseline' scenario.
+G. The United States is expected to receive €539 billion under the 'baseline' scenario.",B,./Global Financial Stability Report 2015 Apr_p0051.png
+ammme_381ba963cb28,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"For a risk-based inspection plan focused on physical security and unauthorized access prevention, which visible asset is most clearly part of the primary perimeter security control that should be logged in the asset register and inspected routinely (e.g., damage, corrosion, breaches)?
+
+Choices:
+A. The exterior metal stair/fire-escape structure on the left
+B. The perimeter fence topped with razor wire in the foreground
+C. The building’s wall vents/louvers on the façade
+D. The roadside streetlight pole near the site boundary",B,./phy31.jpg
+ammme_384e4c860128,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the historical price performance of Maker (MKR) from 2020 to 2025, evaluate the following statements regarding its annual returns, cumulative growth, and drawdown characteristics. Select all that apply.
+A. MKR delivered a massive annual return of approximately +431.6% in 2021, closing the year at $2,553.60 compared to the prior year's $753.02.
+B. The asset experienced its steepest annual decline in 2022, dropping roughly -58.4% from the 2021 peak to close at $586.29.
+C. Following the 2022 trough, MKR rebounded significantly in 2023 with a year-over-year gain of approximately +316.3%, reaching $2,068.76.
+D. Over the full five-year observation period from end-2020 to end-2025, Maker achieved a Compound Annual Growth Rate (CAGR) of approximately +25.4%.
+E. The maximum peak-to-trough drawdown observed in this dataset occurred between 2021 and 2022, representing a loss of roughly -95.4% from the local high.
+F. While 2024 saw a correction of roughly -15.2%, the subsequent year (2025) recovered with a positive return of approximately +17.2% to close at $2,177.71.
+G. The cumulative total return for holding MKR from the start of the dataset (2020) through the end (2025) is approximately +209.6%.","D,G",./MKR_ClosePrice_line_stepped.png
+ammme_3dd81309dc56,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"When defining critical spares for this rack in a CMDB/maintenance plan, which component should be treated as a high-impact shared dependency because its failure would disrupt connectivity for many (or all) server nodes shown?
+
+Choices:
+A. A single 2U compute node (server)
+B. The rack’s vertical mounting rails
+C. The top-of-rack (ToR) switch
+D. An individual 10 Gbps SFP transceiver/module",C,./phy30.jpg
+ammme_3ef9a6a69082,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the provided multi-metric price chart and underlying data for Immutable (IMX), which of the following statements accurately describe the asset's market performance and volatility characteristics over the observed period? Select all that apply.
+A. In 2022, Immutable experienced a severe intra-year drawdown, closing exactly at its annual low, which represented a nearly 76% decline from its opening price.
+B. The year 2023 marked a significant recovery phase where the asset closed more than five times higher than its opening price, despite the annual low remaining identical to the previous year's close.
+C. During 2024, the asset exhibited substantial intra-year volatility, with the annual high exceeding the opening price by over 53%, yet ultimately closing the year lower than it opened.
+D. The asset enjoyed consecutive positive annual returns in 2024, 2025, and 2026, as evidenced by the closing price being strictly higher than the opening price in each of these years.
+E. By the end of 2026, the closing price had depreciated to less than one-third of its 2022 opening price, reflecting a moderate multi-year capital erosion.
+F. In 2025, the asset lost over 80% of its value relative to its opening price, and its annual high was less than half of the previous year's annual high.
+G. Across the entire five-year period, the highest recorded price occurred in 2022, while the lowest recorded closing and low prices both occurred in 2024.","C,F",./IMX_multi_bold_palette.png
+ammme_42cb3ddd1391,Financial,PFP,short_form,time-series plots,Complex Quantitative Reasoning,"The text says defined-benefit plans remained underfunded despite equity recovery because markets had not improved enough to offset lower bond yields. Using the chart, by about how many percentage points was the FTSE 100 funding ratio still below full funding at the 2009 endpoint?",18 pp,./Global Financial Stability Report 2009 Oct_p0040.png
+ammme_4574289f47a1,Physical,EU,short_form,charts,Complex Quantitative Reasoning,"To assess the divergence between price signals and regional supply responses, what is the spread (in percentage points) between coal's annual price growth in 2021 and the projected 2022 percentage increase in European Union coal production?",about 103 percentage points,./Global Financial Stability Report 2023 Apr_p0077.png
+ammme_463dfb2191ed,Financial,MFS,short_form,diagrams,Perception & Extraction,"Based on the text's definition of macro-financial channels in Figure 1.16, how many green arrows depict shocks spilling over directly to companies and households?",two green arrows,./Global Financial Stability Report 2019 Apr_p0037.png
+ammme_474a9d30284b,Physical,DTI,multiple_choice,diagrams,Perception & Extraction,"For a change window, you need to identify the last-hop switching asset for traffic destined to 10.2.0.3 along the dashed path (i.e., the final switch the packet traverses right before reaching that server). Which labeled switch is that last hop?
+
+Choices:
+A. 10.2.2.1
+B. 10.0.2.1
+C. 10.4.1.2
+D. 10.2.0.1
+E. 10.0.1.1",D,./phy75.png
+ammme_4926628ccbde,Financial,PFP,multiple_choice,tables,Multi-Step & Integrative Analysis,"You are evaluating whether to apply a simple volatility-targeting overlay to an existing long-only position. The overlay targets 20% volatility and sets NEXT month’s equity weight using PRIOR month’s reported volatility: weight = min(1.00, 20% / prior-month volatility). Assume monthly returns are measured using month-end prices. Based on the table, which investment conclusions are best supported about the overlay’s effectiveness and the risk signals in this period?
+
+A. The overlay would have reduced exposure going into October because September volatility was already elevated, thereby materially mitigating the October drawdown.
+B. The table supports a conclusion that the risk regime improved monotonically (volatility fell each month), implying a volatility-based overlay would have steadily increased exposure into year-end.
+C. Because month-end prices are consistently above month-average prices across the sample, marking risk at month-end systematically overstates the period’s typical trading level and exaggerates drawdowns.
+D. The overlay would have been fully invested (100% weight) in October, so it would not have cushioned the roughly -23.67% October month-end drawdown; this highlights lag risk/procyclicality when volatility jumps abruptly.
+E. Over Oct–Dec (using the lag rule), the overlay would have produced a worse cumulative return than a constant 100% buy-and-hold over the same month-end window, because it cut exposure after the large sell-off and therefore participated less in the November rebound.
+F. October’s gap between MonthAvgPrice (94.58) and MonthEndPrice (79.75) implies a late-month sell-off of about -15.68% versus the month’s average level, indicating meaningful “end-of-month crash”/implementation shortfall risk if exposures are rebalanced or marked at month-end.
+G. The joint pattern of the largest volatility spike (from 12.33% in Sep to 35.53% in Oct) coinciding with the worst month-end return (Oct) is consistent with volatility clustering and left-tail risk; a PM would be justified in tightening single-name risk limits or adding convex hedges when the volatility regime shifts.","D,E,G",./IBM_QuarterlyBreakdown_pass0167.png ; ./IBM_QuarterlyBreakdown_pass0167.csv
+ammme_4de582a45caf,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"A portfolio manager is evaluating Bitcoin's evolving risk-return profile by comparing the first half (2017–2021) and second half (2022–2026) of the dataset. Considering average annualized volatility, the frequency of negative-return years, and risk-adjusted performance, which of the following statements are correct? Select all that apply.
+A. Average annualized volatility declined by approximately 26.45 pp from the first half (69.67%) to the second half (43.22%), suggesting a structural compression in realized risk
+B. Average annualized volatility declined by approximately 18.73 pp from the first half (61.87%) to the second half (43.14%), reflecting moderate but not dramatic risk reduction
+C. Of the nine years with reported annual returns (2018–2026), exactly four produced negative annual returns, yielding a negative-year frequency of roughly 44.4%
+D. Of the nine years with reported annual returns (2018–2026), exactly three produced negative annual returns, yielding a negative-year frequency of roughly 33.3%
+E. The highest single-year risk-adjusted return ratio (annual return divided by volatility) occurred in 2023 at approximately 4.25, driven by low volatility of 36.66%
+F. The highest single-year risk-adjusted return ratio (annual return divided by volatility) occurred in 2020 at approximately 4.81, driven by the outsized 301.98% annual return
+G. The cumulative return from 2018 through 2026 compounding all nine annual returns is approximately 423%, corresponding to a CAGR of roughly 20.2% over that span","A,C,F,G",./BTC_FinancialRatios_pass0008.png ; ./BTC_FinancialRatios_pass0008.csv
+ammme_4e707a551bfe,Physical,DTI,short_form,real-world imagery,Perception & Extraction,"To support condition assessment and safety-compliance logging, what specific physical feature visible on each door indicates the enclosure can be secured against unauthorized access?",Lockable door handle/lock,./phy33.jpg
+ammme_4f278e087a2c,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the annual closing price history of Kava (KAVA) from 2019 through 2026, evaluate the following statements about its long-term price performance, risk characteristics, and return profile. Select all that apply.
+A. The year-over-year return in 2021 was approximately +206.2%, making it by far the strongest calendar year in the dataset.
+B. From the 2021 year-end peak of $2.67 to the 2026 year-end close of $0.05, KAVA suffered a peak-to-trough drawdown of approximately -65.3%.
+C. The compound annual growth rate (CAGR) over the full 5-year span from end-2019 ($1.50) to end-2026 ($0.03) is approximately -26.3%.
+D. The annualised standard deviation of yearly returns across the seven annual periods is approximately 137.5%, reflecting extremely high volatility.
+E. KAVA experienced three negative annual returns (2022, 2024, 2025) versus four positive ones (2019, 2020, 2021, 2023), indicating a roughly balanced return profile with no clear bearish trajectory after 2021.
+F. The cumulative total return over the entire observation window (end-2019 to end-2026) is approximately -119.8%, representing a near-total loss of value.
+G. The 2022 calendar-year decline of roughly -85.6% was the single largest annual drawdown, followed by the 2025 decline of approximately -82.2%.","A,G",./KAVA_ClosePrice_bar_horizontal.png
+ammme_5069b9d5b3d4,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"What was the percentage change in average daily trading volume for Sui (SUI) between the first and last observed quarters, and what does it imply about the trend in market activity?
+A. Decline of 91.83%, indicating a significant decrease in market participation
+B. Decline of 45.67%, suggesting only a moderate cooling of investor interest despite stable price levels
+C. Increase of 91.83%, consistent with expanding market activity and improving liquidity
+D. Reduction of 93.21%, driven by decreased speculative activity and market consolidation
+E. Drop of 88.45%, reflecting a moderate decline in trading activity relative to overall market trends
+F. Fall of 94.56%, indicating extreme loss of investor confidence and market abandonment
+G. Contraction of 97.30%, aligning with a near-total collapse of trading interest",A,./SUI_QuarterlyBreakdown_pass0272.png ; ./SUI_QuarterlyBreakdown_pass0272.csv
+ammme_531fbfadb4a9,Financial,DRM,short_form,diagrams,Perception & Extraction,"According to the text, a VIX surge prompts flight to quality toward US dollar assets. Based on Figure 2.3's transmission framework, what specific FX market condition directly results from the increased hedging demand that non-US financial institutions place on dealer banks to cover their growing dollar exposures?",Higher hedging and funding costs,./Global Financial Stability Report 2025 Oct_p0071.png
+ammme_546c930f2b28,Financial,PEAI,multiple_choice,tables,Complex Quantitative Reasoning,"A Market has the following limit orders standing on its book for a particular stock shown in the Table.
+
+Ian submits a day order to sell 1,000 shares, limit £ 19.83. Assuming that no more buy orders are submitted on that day after Ian submits his order, what would be Ian's average trade price?
+A. £ 19.70.
+B. £ 19.92.
+C. £ 20.05.
+D. £ 20.92.",B,./fin1.png
+ammme_578e3ecce119,Physical,DTI,multiple_choice,tables,Multi-Step & Integrative Analysis,"As a portfolio manager assessing whether the company’s FY2023 deterioration is primarily an operating-cost issue versus a demand/revenue issue—and whether balance-sheet risk shifted—what conclusions are best supported by the table? Select all that apply.
+A. FY2023 EBITDA margin compression is more consistent with SG&A deleveraging than with cost-of-service pressure, because SG&A rose (30.136B → 32.745B) while COGS fell (59.133B → 54.887B) and EBITDA fell (48.491B → 39.654B).
+B. Even though short-term debt increased (14.097B → 17.239B), the slight decline in Debt/Equity (3.151x → 3.099x) is consistent with a maturity shift (more short-term, less long-term) rather than a meaningful increase in total leverage, given equity increased (91.144B → 92.430B).
+C. The primary driver of the FY2023 EBITDA margin drop (35.40% → 29.60%) was worsening unit economics in the cost of services, as evidenced by higher COGS and a lower gross margin.
+D. Liquidity/refinancing risk likely increased into FY2023 because short-term debt rose by 3.142B (14.097B → 17.239B) while EBITDA fell by 8.837B (48.491B → 39.654B), reducing near-term debt-carrying capacity.
+E. The drop in tax expense (6.523B → 4.892B) is best interpreted as higher pre-tax profitability in FY2023, implying earnings growth despite the decline in operating income.
+F. The EBITDA decline is most consistent with a large impairment of intangibles because intangibles fell materially year over year (189.928B → 189.567B), indicating a write-down that flowed through EBITDA.
+G. Operating efficiency improved in FY2023 because operating income fell less than EBITDA, implying a lower depreciation and amortization burden and better conversion of EBITDA into operating profit.","A,B,D",./VZ_MixedMetrics_pass0383.png ; ./VZ_MixedMetrics_pass0383.csv
+ammme_5934913de107,Financial,PF,multiple_choice,diagrams,Decision Support,"Scenario: You are the finance lead supporting a road agency’s asset management cycle shown in the diagram. Council is asking you to approve a debt-funded package for the Phase 5 Works Program, but only if the proposal is demonstrably aligned with:
+Phase 1: Road agency & stakeholders’ requirements + KRAs/KPIs
+Phase 3: Level of Service standards + targets/current performance + asset performance gap analysis
+Phase 4: Total Needs Program + optimisation/prioritisation + funding scenarios
+Phase 6–7: Audit of work carried out + reviews after completion (feedback into the next cycle)
+Question (Select ALL that apply):
+Which deliverables must be completed and traceable before the financing decision (i.e., before committing to Phase 5), to satisfy the diagram’s governance logic and enable audit/review feedback?
+A. A mapping from stakeholder requirements → KRAs/KPIs and a statement of which KPIs the financing is intended to move.
+B. A quantified Asset Performance Gap Analysis that converts Level-of-Service shortfalls into financially measurable impacts (e.g., user cost, risk cost, regulatory exposure).
+C. A “lowest Year-1 capex” option selected from the Works Program, because it is the most budget-friendly and therefore financeable.
+D. A Total Needs Program with optimisation/prioritisation under multiple funding scenarios, showing NPV/lifecycle cost tradeoffs and affordability constraints.
+E. Defer all economic justification until Audit, because only completed work can be evaluated.
+F. Proceed without publishing the public report/information dissemination elements, since they are communication activities and not part of financing.","A,B,D",./fin4.png
+ammme_59df719a3af9,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"You are conducting a site-condition audit for an on-premises high-density compute/HPC installation. Based only on what is visible in the image, which observations can be reasonably confirmed and should be recorded as part of the asset register / inspection checklist?
+
+Choices
+A. The compute enclosures have door-mounted control/monitoring interfaces (e.g., small display/panel units) that should be inventoried as part of the system.
+B. The compute enclosures appear to have keyed/lockable access (lock cylinders/keys visible), indicating an access-control requirement for operations.
+C. The equipment is installed in an outdoor or weather-exposed environment, requiring weatherproofing and corrosion inspection.
+D. Nearby electrical cabinets include emergency stop / EPO-style buttons, which should be included in safety-critical asset tracking and periodic functional checks.
+E. The installation clearly uses an underfloor (raised-floor) air distribution system that should be documented for cooling-asset dependency mapping.
+F. The compute cabinets show leveling/anchoring feet at the base, implying a need to track stability/fastener condition as part of physical integrity inspections.
+G. A fixed fire-suppression cylinder bank (e.g., gas cylinders) is visible adjacent to the racks, indicating an on-room suppression subsystem to log.","A,B,D,F",./phy32.jpg
+ammme_5c97b43fec0e,Crypto,DA,multiple_choice,time-series plots,Trend & Pattern Interpretation,"Which of the following statements about Gala (GALA) cryptocurrency's price trends are supported by the data from 2021-12-31 to 2026-12-31? Select all that apply.
+A. The highest price of GALA was recorded on 2021-8-27.
+B. The closing price of GALA decreased significantly from 2021-12-31 to 2022-10-24.
+C. The opening and closing prices of GALA diverged significantly towards the end of the period.
+D. The lowest price of GALA was recorded on a single date at the beginning of the period.
+E. The price volatility of GALA, as indicated by the difference between HighPrice and LowPrice, increased steadily over time.
+F. The OpenPrice was higher than the ClosePrice on 2022-12-31.
+G. The overall trend of GALA's ClosePrice from 2021-12-31 to 2026-12-31 was downward.",F,./GALA_multi_bold_palette.png
+ammme_5ccad9f094f6,Physical,DTI,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Using both diagrams, which physical asset → subsystem mappings are clearly consistent with what’s shown?
+
+A. UPS + Transformer (physical power path) → Power Conditioning (data-flow block)
+B. PDU in the racks → Load Balancing (data-flow block)
+C. CRAH units (physical) → CRAH (data-flow block)
+D. Chiller (physical) → Chiller (data-flow block)
+E. Server racks / IT equipment (physical) → Server Power (data-flow block)
+F. Cooling tower (physical) → Network/Lighting Power (data-flow block)","A,C,D,E",./phy80.png ; ./phy81.png
+ammme_5de14e127c3c,Physical,DTI,multiple_choice,time-series plots,Complex Quantitative Reasoning,"An equity analyst is evaluating the growth sustainability of American Tower Corp (AMT) for a long-only infrastructure fund. Based on the provided revenue data, which of the following statements accurately quantify the company's historical performance and projected trajectory? Select all that apply.
+
+A. The revenue CAGR from FY2019 to FY2023 was approximately 9.1%, indicating moderate long-term expansion despite annual volatility.
+B. The revenue CAGR from FY2019 to FY2023 was 10.4%, derived from the arithmetic mean of the annual growth rates over the period.
+C. Following the 2023 contraction, revenue is projected to expand by 25.2% over the two-year period ending FY2025.
+D. The 44.7% growth in FY2021 represents an absolute revenue increase exceeding $300 million year-over-year.
+E. The implied CAGR for the final two years (FY2023–FY2025) is 20.8%, matching the final year's standalone YoY rate.
+F. Revenue contracted by 15.0% from the FY2021 peak level to the FY2023 closing level.
+G. Cumulative revenue growth from FY2019 to FY2025 is exactly 76.6%, equal to the sum of the reported YoY rates.","A,B,D,E",./AMT_Revenue_yoy_bar_line.png
+ammme_61bd7d7d5543,Financial,PEAI,multiple_choice,tables,Complex Quantitative Reasoning,"An analyst gathers the following information for a market-capitalization-weighted index comprised of securities MNO, QRS, and XYZ in the table.
+
+The price return of the index is:
+A. -9.33 %.
+B. -10.23 %.
+C. -13.90 %.
+D. -12.23 %.",B,./fin2.png
+ammme_6637a526b055,Physical,DTI,short_form,diagrams,Perception & Extraction,What action enables some nodes to enter sleep mode?,Data migration,./phy78.png
+ammme_695dc5b770d1,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"Based on the labels in the diagram, which items are explicitly shown as power-resilience assets (i.e., equipment intended to keep critical loads powered during outages or power disturbances)?
+
+A. UPS
+B. Generators
+C. Air conditioning system
+D. CCTV camera
+E. NCC room
+F. Raised floor
+G. Security equipments","A,B",./phy83.png
+ammme_6d8778621527,Financial,PEAI,short_form,time-series plots,Complex Quantitative Reasoning,By how many percentage points did BDC loan prices deviate from B-rated leveraged loan prices in 2020:Q4?,About 0.8 percentage points.,./Global Financial Stability Report 2024 Apr_p0086.png
+ammme_7009748acf80,Physical,DTI,short_form,diagrams,Perception & Extraction,What technique provides redundant Layer-3 pathing in the image?,ECMP,./phy79.png
+ammme_70fa054d1ae9,Financial,BFI,multiple_choice,tables,Multi-Step & Integrative Analysis,"Which of the following statements about central bank tiering schemes are supported by the data in Table 4.2.1 and the text?
+A. The European Central Bank introduced a two-tier system at the end of 2014.
+B. The exemption threshold for the Euro Area is six times the minimum reserve requirement.
+C. Switzerland charges a negative interest rate of -0.87% on nonexempt reserves.
+D. Japan implemented tiering in September 2019.
+E. The introduction of tiering in the Euro Area is estimated to save banks €6.0 billion per year.
+F. The savings from tiering for Euro Area banks are equivalent to a 0.01% increase in return on equity.
+G. Switzerland revised its exemption threshold in November 2019.","B,G",./Global Financial Stability Report 2020 April_p0098.png
+ammme_78560ca5500b,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"During a design-for-operations review, you must select the highest-priority rack-level design improvement that is most clearly justified by the condition shown and that directly reduces maintenance risk and unplanned outages. What should be prioritized first?
+
+Choices (one right choice; randomized)
+A. Replace all copper cabling with fiber to reduce EMI
+B. Add rear-door heat exchangers to increase cooling capacity
+C. Install additional rack lighting to improve visibility
+D. Implement structured cable management and labeling (vertical/horizontal managers + routing discipline) 
+E. Convert the rack to a fully enclosed cold-aisle containment pod",D,./phy44.jpg
+ammme_79b71dcbf018,Crypto,DA,short_form,charts,Multi-Step & Integrative Analysis,"The text states that DeFi's low margins raise concern about underpricing risk. Using Panel 2 of Figure 3.12, what is the approximate price-cost margin for DeFi platforms relative to their expected loss, and does this confirm the text's concern about risk underpricing?",≈0.2–0.3%; yes.,./Global Financial Stability Report 2022 Apr_p0098.png
+ammme_7b22ef6c5054,Financial,DRM,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"The text reports that climate-related financial stability risk operates through two channels and notes that future physical risk can lower asset prices today while governments and insurance can cushion shocks. Based on the chart, which of the following are supported?
+A. The transmission map contains 3 distinct channels—one for current climatic disasters and one for future climatic disasters—matching the text’s statement that the financial sector is exposed through two channels.
+B. Across the two channels, there are 6 rectangular climate-sequence boxes before spillovers reach sectors or markets: 3 on the left (Climate, Climatic hazards, Climatic disasters) and 3 on the right with the same labels.
+C. The chart shows 1 exposure/vulnerability nodes, one attached to each channel, consistent with the text’s description of physical risk as a combination of climatic hazards, exposures, and vulnerabilities.
+D. There are 3 core financial-system blocks centered at the bottom—Insurers, Asset markets, and Banks—supporting the text’s claim that shocks can ripple through investor portfolios and financial institutions’ balance sheets.
+E. The government appears in 3 separate sector blocks—one in each channel’s lower spillover area—supporting the text’s point that governments cushion shocks but may also face balance-sheet strain.
+F. Only the current-disaster channel includes a dedicated ‘Decline in productivity growth’ box, which aligns with the text’s and footnote’s discussion that climate change may reduce productivity growth and that this will exclusively affect asset prices in the future.
+G. The chart’s right-side bracket labeled ‘Current investor beliefs and attention’ spans the current-disaster channel rather than the future channel, consistent with the text’s emphasis that investor reactions to ongoing physical damages can trigger a delayed repricing of assets.","B,D",./Global Financial Stability Report 2020 Apr Ch5 p87_p0001.png
+ammme_7c6502372e13,Financial,PEAI,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Based on the text's analysis of leverage in private credit markets and the structural diagram provided in Figure 2.8, which of the following statements accurately describe the distribution, magnitude, and risks of leverage across the private credit ecosystem?
+A. As depicted in Figure 2.8, Leverage Providers supply leverage directly to Investors via Channel 1, a practice the text warns subjects them to margin calls, even though most closed-end funds themselves operate with zero leverage.
+B. Figure 3.7 illustrates Leverage Providers extending leverage to Portfolio Companies through Channel 4, entities which the text notes often carry higher debt levels or leverage ratios deemed excessive by banks.
+C. While Figure 1.9 shows leverage entering the system through a Fund-Owned SPV or the fund itself (Channel 3), the text reveals that closed-end private credit funds at the 122th percentile exhibit borrowing-to-assets ratios of approximately 0.88.
+D. The text indicates that closed-end private credit funds at the 64th percentile have derivatives-to-assets ratios of about 0.77, existing within the complex structure in Figure 2.1 where Leverage Providers inject leverage across 2 distinct channels.
+E. Figure 3.4 maps 2 sequential downward flows of equity or credit investment from Investors to Portfolio Companies, while the text cautions that multiple layers of leverage across these entities could magnify losses during forced deleveraging.
+F. The text explains that leverage can be amplified through collateralized fund obligations transferring interests to a special-purpose vehicle, corresponding to Figure 3.2 which shows a Fund-Owned SPV receiving leverage from banks or hedge funds via Channel 1.
+G. Although Figure 2.8 maps a network where Leverage Providers interact with 3 distinct levels of participants (Investors, Funds/SPVs, and Portfolio Companies), the text states that evaluating this leverage from a network perspective is currently impeded by data constraints.","A,G",./Global Financial Stability Report 2024 Apr_p0083.png
+ammme_7d553d6f183b,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,"What is the compound annual growth rate (CAGR) of Maker's closing price over the full 5-year period from end-of-2020 ($585.73) to end-of-2025 ($1,813.70)?",25.4% CAGR,./MKR_ClosePrice_line_stepped.png
+ammme_836075d38fef,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,Calculate the Compound Annual Growth Rate (CAGR) of the Close Price from year-end 2023 to year-end 2025.,approximately -53.76% per year,./ICP_IncomeStatement_pass0229.png ; ./ICP_IncomeStatement_pass0229.csv
+ammme_85c56da2f385,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"You’re auditing surge protection layering in this facility. Based on the diagram’s labels and where the callouts point, which statements about surge suppressor placement are correct?
+
+A. A Category B surge suppressor is installed at the generator transfer switch.
+B. A Category C surge suppressor is installed at the generator transfer switch.
+C. The UPS OUT is labeled as having the Category B surge suppressor.
+D. The UPS IN is labeled as having the Category B surge suppressor.
+E. Each Power Distribution Module (PDM) includes an internal Category B surge suppressor.
+F. Each PDM includes an internal Category C surge suppressor.
+G. The main switchboard is labeled with a Category C surge suppressor.
+H. The transformer is labeled with an internal Category B surge suppressor.","B,D,E",./phy84.png
+ammme_8866c31bdc7f,Physical,DTI,short_form,real-world imagery,Perception & Extraction,Which labeled room most directly provides battery-backed ride-through power to critical loads during a utility outage?,UPS/Battery BUP Room,./phy82.png
+ammme_8f62c421ffbd,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,"Assume you held $5,000 BTC and $5,000 ETH exactly 24 hours ago (ignore fees). Using the displayed 24h changes, what is the approximate portfolio value now?","$10,000.5",./fin5.png ; ./fin6.png
+ammme_9153269ee2bb,Financial,MACRO,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Using both the discussion of cross-border housing spillovers and the Figure 3.4 network diagram, which statements correctly characterize the transmission channels an analyst should include when assessing synchronized housing-market risk across Country A and Country B?
+A. The figure contains 12 labeled boxes in total, and exactly 3 of them are house-price nodes—one for each country—matching the text’s focus on comovement in house prices across countries.
+B. There are 2 explicitly global intermediary boxes for market participants—""Global investors"" and ""Global lenders"" presented together in one central node—and the text explains that common lenders or investors can transmit shocks across countries even when fundamentals are not the main driver.
+C. Each country block shows 4 domestic driver boxes around house prices—Supply constraints, Domestic financial conditions, Business cycle, and Local policy—so across both countries there are 8 such country-specific driver boxes, consistent with the text’s claim that supply constraints and local policy also contribute to synchronization.
+D. The central transmission spine has 4 vertically stacked global/trade nodes—global investors/global lenders, global financial conditions, and trade/FDI—and the text specifically links global financial conditions to capital flows and mortgage-rate effects rather than requiring direct housing investment flows.
+E. The diagram shows 1 red cross-border links from the global investor/lender node toward the two countries’ domestic financial conditions and 1 additional red links from Trade/FDI toward the two business-cycle nodes, aligning with the text’s two emphasized international mechanisms: portfolio channels and financial-condition spillovers.
+F. Expectations sits above the country blocks and sends downward connections into the system affecting both countries, which is consistent with the figure title and the text’s argument that synchronized house prices are not driven solely by local fundamentals.
+G. Counting only the country-level house-price determinants directly attached to each blue house-price box, each country has 3 direct inputs or feedback links, while the cross-country synchronization channels operate through the central global blocks; this fits the text’s distinction between domestic conditions and international transmission mechanisms.","B,C,F",./Global Financial Stability Report 2018 Apr_p0113.png
+ammme_96c5b34476a7,Physical,DTI,multiple_choice,diagrams,Complex Quantitative Reasoning,"During a generator-only endurance test, you have a 2.5 MW diesel generator feeding the data center at 13.2 kV (as shown). Using the losses indicated in the diagram—UPS: 94% efficient (6% loss), two transformers: 99.7% efficient each (0.3% loss each), and ~1% loss in switchgear/conductors—what is the closest maximum steady IT load (208 V) you can support without exceeding the generator’s 2.5 MW rating?
+
+Choices:
+A. 2.28 MW
+B. 2.31 MW
+C. 2.38 MW
+D. 2.50 MW",B,./phy74.png
+ammme_978fa704bf5e,Financial,PFP,multiple_choice,charts,Complex Quantitative Reasoning,"Based on the provided ""CEO Pay vs. Financial Growth"" chart and its footnotes, which of the following statements are accurate regarding the relationship between executive compensation and the firm's financial performance metrics?
+
+A. Between 2017 and 2018, CEO compensation was reduced by 14% despite Operating Income (as adj.) and Revenue both showing year-over-year growth.
+B. The year with the largest year-over-year percentage increase in CEO compensation is also the year with the largest absolute dollar increase in Revenue.
+C. The year with the most severe year-over-year percentage reduction in CEO compensation coincides with a year where Revenue, AUM, and Operating Income all experienced year-over-year declines.
+D. The absolute dollar increase in CEO compensation from 2020 to 2021 was greater than the absolute dollar increase from 2023 to 2024.
+E. In 2023, a 9% increase in CEO pay was awarded despite both Operating Income (as adj.) and Revenue experiencing year-over-year declines.
+F. The reconciliations for non-GAAP Operating Income for the years 2019, 2020, and 2021 can be found in the Form 10-K for the year ended December 31, 2019.
+G. In every year where AUM experienced a year-over-year decline, CEO compensation also experienced a year-over-year decline.
+H. The highest absolute CEO compensation over the ten-year period occurred in the same year that AUM surpassed $12 trillion.","A,C,G",./fin8.png
+ammme_9ac446bf083f,Financial,DRM,short_form,diagrams,Multi-Step & Integrative Analysis,"What is the maximum counterparty default-related loss for counterparty C if both A and D fail, as described in the text and shown in the second figure?",$10,./Global Financial Stability Report 2009 Apr_p0129.png
+ammme_9b2619672010,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"For a DCIM/CMDB used to manage capacity, change control, and physical security in a data center like the one shown, which visible items should be recorded as trackable infrastructure elements (location-coded, auditable, and maintainable)?
+
+Choices:
+A. The drop ceiling tile grid above the room
+B. The rack/row identifier labels (e.g., “R3.12”, “R3.13”) visible on the enclosure line
+C. The technician’s uniform/jacket
+D. The overhead cable tray carrying bundled blue cabling runs
+E. The wire-mesh cage/partition enclosing the rack rows
+F. The floor coating/finish in the aisle","B,D,E",./phy24.jpg
+ammme_9c60f4f0b61a,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"Analyze the price performance, trading volume trends, and drawdown severity for Sei (SEI) from November 2025 to February 2026. Based on the provided quarterly financial data, select all statements that accurately reflect the asset's market dynamics. Select all that apply.
+A. Open price depreciated by exactly 52.63% from November 2025 to February 2026, reflecting sustained downward momentum across the observed quarterly period.
+B. Average weekly trading volume contracted by approximately 62.59% between November 2025 and January 2026, indicating a severe reduction in market participation.
+C. Open price depreciated by exactly 35.71% from November 2025 to February 2026, reflecting sustained downward momentum across the observed quarterly period.
+D. Average weekly trading volume contracted by approximately 58.29% between November 2025 and January 2026, indicating a severe reduction in market participation.
+E. The maximum drawdown reached its most severe point at -32.80% in November 2025, establishing a floor before volatility compressed in subsequent months.
+F. The maximum drawdown reached its most severe point at -33.21% in January 2026, coinciding with a 42.11% decline in the open price relative to November 2025.
+G. Open price depreciated by exactly 47.37% from November 2025 to February 2026, reflecting sustained downward momentum across the observed quarterly period.","A,B,F",./SEI_QuarterlyBreakdown_pass0296.png ; ./SEI_QuarterlyBreakdown_pass0296.csv
+ammme_9e23945616f6,Financial,ABSS,short_form,diagrams,Complex Quantitative Reasoning,"If a bank retains the mezzanine tranche in a Re-Remic transaction with a structure as shown, what is the resulting risk-weighted par value percentage?",223%,./Global Financial Stability Report 2009 Oct_p0107.png
+ammme_a1f111658cf0,Physical,WWI,multiple_choice,real-world imagery,Multi-Step & Integrative Analysis,"According to the provided definition and the conditions visible in the image, which factors most likely drive the erosion shown?
+
+A. Repeated impact of strong waves against an unprotected shoreline
+B. Wind-driven wave intensification that increases shoreline attack energy
+C. Freeze–thaw expansion as the primary direct erosive force removing bank material
+D. Vehicle traffic compaction along the shoreline as the dominant erosion mechanism
+E. Long-term chemical dissolution of soil minerals as the main cause of rapid bank retreat
+F. Subsurface tunneling by burrowing animals as the primary driver of shoreline failure","C,F",./phy14.jpg
+ammme_a296da4d12fd,Crypto,DA,multiple_choice,time-series plots,Complex Quantitative Reasoning,"Based on the 24h changes shown, which statement is correct?
+
+A. ETH underperformed BTC by about 0.73 percentage points
+B. ETH outperformed BTC by about 0.73 percentage points
+C. Both BTC and ETH increased over the last 24h
+D. Both BTC and ETH decreased over the last 24h",B,./fin5.png ; ./fin6.png
+ammme_a5d55f3f28d3,Physical,DTI,short_form,real-world imagery,Perception & Extraction,What is the ribbed HV component?,cable termination (sealing end).,./phy59.jpg
+ammme_aabd5a41c196,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the compound annual growth rate (CAGR) of Hedera's ClosePrice from 2019-12-31 to 2026-12-31?,0.3219,./HBAR_multi_bold_palette.png
+ammme_ab79b6b3325a,Physical,DTI,multiple_choice,charts,Complex Quantitative Reasoning,"An equity analyst is evaluating American Tower Corp's (AMT) profitability conversion and earnings quality for FY2020, using the P&L bridge data. Based on the reported figures (Revenue: $495.7M for the segment shown, Operating Income: $2.888B, Net Income: $1.691B for FY2020; prior year FY2019: Operating Income $2.688B, Net Income $1.888B), which of the following financial conclusions are correct? Select all that apply.
+
+A. AMT's net income margin on the reported segment revenue in FY2020 was approximately 341.1%, confirming that the $495.7M revenue figure represents only a partial segment, not consolidated revenue, making margin computation on this base misleading for valuation purposes.
+B. Operating Income grew at a YoY rate of approximately 7.4% from FY2019 ($2.688B) to FY2020 ($2.888B), while Net Income declined by approximately 10.4% over the same period, indicating a significant below-the-line drag (interest, taxes, or non-operating items) that compressed earnings conversion.
+C. The Operating Income CAGR from FY2018 ($1.905B) to FY2020 ($2.888B) was approximately 23.1%, suggesting AMT achieved hyper-growth in core operations over this two-year span.
+D. Operating Income grew from $2.688B in FY2019 to $2.888B in FY2020, a YoY increase of approximately $200M or ~7.4%, while Net Income fell from $1.888B to $1.691B, a decline of ~$197M or approximately 10.4%, implying that below-the-line costs (interest expense, tax, or non-cash charges) absorbed the entire operating income gain and then some.
+E. The ratio of Net Income to Operating Income (earnings conversion ratio) deteriorated from approximately 70.2% in FY2019 to approximately 58.6% in FY2020, a compression of ~11.6 percentage points, signaling rising below-the-line costs relative to operating profit.
+F. The Operating Income CAGR from FY2018 ($1.905B) to FY2020 ($2.888B) was approximately 12.3%, consistent with AMT's long-run tower lease escalation and new tenant co-location growth.
+G. Net Income declined from $1.888B in FY2019 to $1.691B in FY2020, a drop of $197M, which represents a ~10.4% YoY decline; this is fully explained by a contraction in Operating Income over the same period.","D,E",./AMT_waterfall_2020-12-31_sideways.png
+ammme_ac8d1f7aa1fe,Physical,DTI,multiple_choice,real-world imagery,Perception & Extraction,"You are estimating the preventive-maintenance workload for this data center roof by identifying which subsystem has the largest visible population of similar rotating equipment (i.e., many repeating fan-driven units). Which subsystem most clearly fits that description?
+
+Choices:
+A. The rooftop backup generators
+B. The rooftop electrical distribution cabinets/switchgear
+C. The rooftop cooling towers / heat-rejection units
+D. The rooftop roof-access enclosures and walkways",C,./phy25.jpg
+ammme_ac9935424158,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"What was the percentage change in the number of trades for XRP between 2024-12-30 and 2025-01-27, and what does it imply about market activity?
+A. 237.63% increase, indicating significantly heightened market activity
+B. 337.63% increase, suggesting a speculative bubble in XRP trading
+C. 237.63% decrease, showing a sharp decline in investor interest
+D. 137.63% increase, reflecting moderate growth in trading volume
+E. 337.63% decrease, implying a dramatic loss of market confidence
+F. 437.63% increase, indicating extreme market volatility
+G. 137.63% decrease, suggesting a minor correction in trading activity",A,./XRP_MixedMetrics_pass0032.png ; ./XRP_MixedMetrics_pass0032.csv
+ammme_ad06c8f41366,Financial,PF,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Based on the IMF's analysis of external risks to emerging market economies in the text and the transmission mechanisms outlined in Figure 1.13, which of the following statements accurately synthesizes the data and qualitative findings?
+A. In a scenario where rising global risk premiums make external liabilities more burdensome—a transmission path shown in Figure 1.51—the text projects the weak tail of emerging market nonfinancial corporate debt would increase to over 18 percent.
+B. Figure 1.13 illustrates that rising protectionism can lead to lower commodity prices, a macroeconomic shock that the text notes previously caused the weak tail of corporate debt to hit a 15 percent peak in 2015.
+C. The text defines the weak tail of corporate debt as obligations of firms with interest coverage ratios of less than 1, a metric that directly reflects the 'Lower debt-servicing capacity' outcome of external risks detailed in Figure 1.28.
+D. If unproductive fiscal expansion leads to a faster rise in U.S. yields as outlined in Figure 1.13, the text estimates the resulting scenario of rising global risk premiums would increase the weak tail of corporate debt by $135 billion.
+E. Figure 1.55 illustrates that higher global risk premiums make external liabilities more burdensome, a vulnerability highlighted in the text's example of multisector bond funds reducing their emerging market exposure by $21 billion in 2016.
+F. Figure 1.62 indicates that external risks culminate in 'Emerging Market Bank and Financial Stability Risks,' a dynamic exemplified in the text where a single country faced an almost $9 billion reduction in bond exposure from a single asset manager's funds.
+G. The transmission of external risks shown in Figure 1.49 includes external liabilities becoming more burdensome, a vulnerability underscored by the text's note that a single asset manager's reallocation represented an estimated 9 percent of one country's total sovereign bonds.","B,D",./Global Financial Stability Report 2017 Apr_p0032.png
+ammme_b603e651e8ff,Crypto,DA,multiple_choice,tables,Trend & Pattern Interpretation,"A portfolio manager is evaluating XRP's 2022 risk-return profile using the monthly average daily return series and year-end summary metrics shown in the table. Which of the following investment conclusions are best supported by the data? Select all that apply.
+A. The sustained negative average daily returns from April through June 2022 coincided with the broader crypto deleveraging cycle, but XRP's September rally to +1.44% average daily return suggests idiosyncratic catalyst-driven repricing unrelated to macro conditions.
+B. The cumulative pattern of seven months with negative average daily returns versus only four positive months, combined with a -64.91% max drawdown, indicates persistent downside momentum that dominated intermittent relief rallies throughout 2022.
+C. XRP's strongest monthly average daily return of +1.44% in September 2022 exceeded its worst month of -1.13% in April in absolute magnitude, demonstrating that upside volatility structurally exceeded downside volatility across the full year.
+D. The average daily volume of $177.01M at year-end combined with the -64.91% max drawdown implies that institutional liquidity providers were net sellers throughout 2022, systematically driving the drawdown through concentrated position unwinding.
+E. The transition from positive average daily returns in Q1 2022 to predominantly negative returns from April onward, culminating in a -64.91% peak-to-trough drawdown, is consistent with a bear-market regime where brief positive months failed to reverse the dominant trend.
+F. XRP's high price of $0.93 recorded during the period, paired with positive February and March returns, suggests the asset peaked in early 2022 before entering a structural decline that the July and September bounces could not meaningfully offset.
+G. The near-zero average daily return of -0.04% in October 2022 signals a volatility compression regime that typically precedes trend reversal, indicating the drawdown had likely exhausted by mid-Q4 before November and December resumed selling.","B,E",./XRP_MixedMetrics_pass0033.png ; ./XRP_MixedMetrics_pass0033.csv
+ammme_be1ae7b800dc,Crypto,DA,short_form,time-series plots,Complex Quantitative Reasoning,What was the Compound Annual Growth Rate (CAGR) of STX ClosePrice from 2019 to 2026?,0.0791,./STX_ClosePrice_yoy_dot_step.png
+ammme_be3f554e881d,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"Question (asset management):
+You are building a data-center asset register and capacity plan from a site walkdown. Based on what is visible in the room, which items most clearly represent enabling infrastructure that should be tracked for power/cabling capacity and maintainability (not just general building finishes)?
+
+Choices:
+A. The suspended ceiling grid/tiles
+B. The large power/electrical cabinets lined along the wall
+C. The two people in the room (staffing presence)
+D. The raised-floor system (removable floor panels)
+E. The repeated floor cutouts/penetrations intended for cable routing (black openings)
+F. The painted wall surfaces and room color","B,D,E",./phy28.jpg
+ammme_c18f307a5a82,Financial,MFS,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Based on both the text discussion of constrained policy options and Figure 1.47's illustration of the shrinking policy choice set, which of the following statements correctly characterizes the financial stability risks and policy constraints described on this page?
+A. The crisis was entering its fifth year as of the report's publication in September 2011, meaning it began around 2007, and Figure 1.98 shows the intersection of economically viable and politically feasible options narrowing over time.
+B. Policy rates across advanced economies were at or near the zero boundary, which the text notes provides scope for balance sheet repair but Figure 1.90 implies this monetary tool is part of a shrinking feasible set.
+C. The report identifies that both private and sovereign balance sheets carry heavy debt burdens, and Figure 1.47 conceptually shows that the overlap between economically viable and politically feasible solutions has contracted.
+D. The EFSF's expanded ability to buy back bonds in the secondary market was cited as a tool to reduce yield volatility and spreads, representing one of the remaining options within the shrinking policy set depicted in Figure 1.94.
+E. Emerging markets are described as being at a later stage in the credit cycle relative to advanced economies, facing overheating risks, while Figure 1.74's shrinking policy set specifically applies to advanced economy constraints.
+F. The euro area summit of July 21, 2011 produced decisions that enhanced crisis management tools, representing an attempt to act within the narrowing window of politically feasible and economically viable options shown in Figure 1.47.
+G. The report recommends mortgage modifications involving principal write-downs as a targeted U.S. policy to address household negative equity, illustrating the type of specific intervention still within the feasible set depicted in Figure 1.23.","C,F",./Global Financial Stability Report 2011 Sep_p0057.png
+ammme_c33c91022eed,Physical,DTI,short_form,real-world imagery,Multi-Step & Integrative Analysis,"You’re building a failure-impact dependency graph for the data hall. Based on the diagram, which labeled assets are on the critical internal power path that routes/conditions/switches/distributes power to IT loads (i.e., exclude energy sources/reserves like generators, fuel tanks, batteries, and exclude cooling/safety/security systems)?
+
+A. Generators
+B. Power Distribution
+C. Battery Banks
+D. Static Transfer Switches
+E. Supplemental Cooling System Pump
+F. Power Conditioning Units
+G. Fuel Tanks
+H. UPS Systems",B D F H,./phy85.jpg
+ammme_c3d47536c745,Physical,DTI,multiple_choice,diagrams,Perception & Extraction,"You’re building an asset hierarchy in a CMMS and need to tag equipment that belongs to the chilled-water loop (used to deliver cooling to the data hall). Based on the diagram’s legend (blue dashed = chilled water flow), which assets are clearly on the chilled-water flow path?
+
+Choices:
+A. Primary Switch Gear
+B. Chiller
+C. Economizer
+D. CRAC (Computer Room Air Conditioner)
+E. Chilled Water Distribution Pumps
+F. Uninterrupted Power Supply (UPS)
+G. Cooling Tower
+H. Flywheel/Battery Backup","B,C,D,E,G",./phy69.png
+ammme_c46df1090a5b,Physical,DTI,multiple_choice,diagrams,Perception & Extraction,"You’re documenting a service-request dependency path for incident response. Based on the “Data service demand and instruction flow” shown on the left side of the diagram (top-to-bottom), which sequence best represents the order of network assets a request traverses from the Internet to reach a function node?
+
+Choices:
+A. Internet → Aggregation switch → Core switch → Front-end/Back-end switch → Function node
+B. Internet → Core switch → Aggregation switch → Front-end/Back-end switch → Function node
+C. Internet → Core switch → Front-end/Back-end switch → Aggregation switch → Function node
+D. Internet → Front-end/Back-end switch → Aggregation switch → Core switch → Function node",B,./phy77.png
+ammme_c8fd22e2bd49,Crypto,DA,multiple_choice,time-series plots,Multi-Step & Integrative Analysis,"Based on Figure 3.11 and the accompanying text discussing cyberattacks on decentralized finance platforms, which of the following statements about DeFi cyber risk and its financial impact is supported by the data?
+A. The gross value stolen in DeFi cyberattacks peaked in Q3 2021 at approximately $900 million, coinciding with the quarter that also had the highest number of incidents at roughly 25.
+B. In most cases, more than 39 percent of the total value locked is lost or withdrawn following a cyberattack, as indicated by the median line in Panel 1 reaching approximately -26 percent within the first few days after an incident.
+C. The interquartile range in Panel 3 shows that in extreme cases the cumulative abnormal return can reach approximately -77 percent by day 17, suggesting an entire platform can collapse in the aftermath of an attack.
+D. Cyberattacks are associated mostly with three vectors: distributed denial-of-service attacks, vulnerabilities in computer code, and scams by developers.
+E. On average, half of DeFi platform deposits are provided by fewer than 10 accounts, meaning that an idiosyncratic withdrawal by a large depositor can materially impact platform liquidity and potentially trigger bank-run dynamics.
+F. The number of DeFi cyberattack incidents rose from near zero in Q1 2020 to approximately 20 per quarter by Q3 2021, representing a surge that the text describes as having increased substantially in mid-2021.
+G. DeFi deposits are not eligible for any deposit insurance or central bank liquidity support measures, which amplifies the financial stability risk when cyberattacks trigger depositor withdrawals.","F,G",./Global Financial Stability Report 2022 Apr_p0097.png
+ammme_cdc076760e7d,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"What was the compound annual growth rate (CAGR) of Polkadot's (DOT) volatility over the period from 2024-12-31 to 2026-12-31, and what does it imply about the asset's risk profile?
+A. CAGR of 8.63%, indicating a moderate increase in risk
+B. CAGR of 7.42%, suggesting stable risk characteristics
+C. CAGR of 8.67%, implying rising risk over the period
+D. CAGR of -4.21%, indicating decreasing volatility
+E. CAGR of 10.85%, showing a sharp escalation in risk
+F. CAGR of 9.12%, reflecting an accelerating risk trend
+G. CAGR of 5.29%, consistent with a declining risk profile",C,./DOT_FinancialRatios_pass0090.png ; ./DOT_FinancialRatios_pass0090.csv
+ammme_cdd5168debfb,Physical,DTI,short_form,real-world imagery,Perception & Extraction,What maintenance function do the red-blade devices provide?,Electrical isolation for maintenance,./phy54.jpg
+ammme_d7b6d6141962,Physical,DTI,multiple_choice,charts,Decision Support,"You are planning a large-scale network expansion and need to minimize capital cost as the data center scales to roughly 10,000 hosts. Based on the plotted cost curves, which network design option shows the lowest estimated cost at that scale?
+
+Choices:
+A. 7:1
+B. 1:1
+C. Fat-tree
+D. 3:1",C,./phy27.png
+ammme_d9733459c4a2,Crypto,DA,multiple_choice,tables,Complex Quantitative Reasoning,"Based on the provided monthly return data for Polygon (MATIC), which statement accurately quantifies the asset's performance profile and return distribution characteristics over the observed period?
+A. The asset generated a cumulative loss of -18.35% despite a positive arithmetic mean return of 1.62% over the nine-month observation window.
+B. Monthly volatility of returns reached 24.51%, indicating high risk-adjusted inefficiency relative to the realized arithmetic mean gain of 1.62%.
+C. Positive momentum persisted for five consecutive months from March through July, driving a peak interim gain of 47.74% before the Q3 correction.
+D. The cumulative compound return totaled -23.46%, reflecting capital erosion despite three individual months posting gains exceeding 30.00%.
+E. An investor holding through the period experienced a maximum interim drawdown of 31.78% in October, which matched the worst single-month performance.
+F. The arithmetic average monthly return of 1.62% suggests positive expectancy, yet the negative geometric mean of -4.15% confirms net value destruction.
+G. A win rate of 44.44% across the nine months indicates frequent profitability, though the magnitude of losses in March and October dominated performance.",D,./MATIC_MixedMetrics_pass0108.png ; ./MATIC_MixedMetrics_pass0108.csv
+ammme_dbadc9855d67,Financial,PF,short_form,diagrams,Multi-Step & Integrative Analysis,"According to the text, LCBM development aims to limit losses to domestic investors during debt restructuring. In Figure 3.1's framework, which quadrant (defined by its specific financial stability risks) represents the scenario where absorption capacity is low but domestic buyers are nonetheless forced to hold sovereign debt, creating the highest sovereign-bank nexus risk that LCBM development seeks to mitigate?","Low absorption, high resident share",./Global Financial Stability Report 2025 Oct_p0099.png
+ammme_dbbaccd8c4e7,Physical,DTI,short_form,diagrams,Complex Quantitative Reasoning,"An asset manager is budgeting for an optical transceiver refresh for all physical links explicitly shown between the Layer 3 Border Routers and Layer 2 Access Routers. If each link requires a transceiver at both ends, how many transceivers must be procured?",16,./phy79.png
+ammme_e50794cbc676,Crypto,DA,multiple_choice,tables,Trend & Pattern Interpretation,"A portfolio manager is evaluating Litecoin's risk-return profile across the 2021–2026 period. Based on the annual growth data, which investment conclusion is best supported by the observed trends? Select all that apply.
+
+A. The 2024 period represents the strongest risk-adjusted year for LTC holders, as close price appreciation of ~42% was accompanied by rising volume and a positive high-price trend, suggesting broad-based demand rather than thin-market price manipulation.
+B. The 2025–2026 sequence signals a classic liquidity-driven unwind, where collapsing trading volume in 2026 (~90% total volume decline) coincided with sustained price deterioration, consistent with capitulation-phase dynamics in crypto bear markets.
+C. The 2022 drawdown was primarily a volume-driven liquidity crisis rather than a fundamental repricing, evidenced by the fact that open prices actually rose 17.69% YoY even as close prices fell 52%, indicating intra-year selling pressure overwhelmed structural demand.
+D. The divergence between close price growth (+41.81%) and average close price growth (-2.87%) in 2024 indicates that the year-end rally was a late-period spike rather than sustained appreciation, a pattern that increases reversion risk for momentum-based strategies.
+E. The 2023 recovery was driven by renewed institutional volume inflows, as evidenced by the 18.63% total volume increase paired with a 52% open price decline, suggesting large block trades were accumulating at discounted levels throughout the year.
+F. The 2021 data shows volume growth (~335%) dramatically outpacing close price appreciation (~18%), which is characteristic of speculative froth where turnover velocity far exceeds fundamental value creation, a precursor to the 2022 correction.
+G. The 2025 period demonstrates a healthy consolidation pattern, as the 26.15% increase in average close price alongside rising volume of ~19% indicates that price support was building at progressively higher levels despite the year-end close price decline.","A,B,D,F",./LTC_GrowthAnalysis_pass0111.png ; ./LTC_GrowthAnalysis_pass0111.csv
+ammme_e63fc921f056,Physical,DTI,multiple_choice,real-world imagery,Decision Support,"You are documenting power-supply dependency assets that could materially affect continuity for a nearby telecom core site (e.g., switch center/data facility). Based on what is visible, which items should be classified as primary power-system assets to track for condition monitoring and outage coordination (not temporary logistics/materials)?
+
+A. Steel lattice gantries/structures supporting the high-voltage bus
+B. Wooden shipping crates used for delivered equipment
+C. Large power transformers (the repeated heavy units aligned on the left)
+D. Overhead conductors and their line/bus connections across the yard
+E. Stacked wooden pallets near the equipment row
+F. Loose scrap/metal piles on the ground near the right foreground","A,C,D",./phy55.jpg
+ammme_e79441b9a63c,Financial,ABSS,short_form,diagrams,Multi-Step & Integrative Analysis,"According to the text, mortgage prepayments create a specific type of risk for GSEs. Based on the flowchart, which entities act as the counterparty when GSEs hedge this specific risk?",Banks,./Global Financial Stability Report 2008 Oct_p0053.png
+ammme_e7a66d83067d,Financial,PEQ-V,short_form,diagrams,Multi-Step & Integrative Analysis,"The text says the shift toward sustainable investment funds supports the economy through two main channels. In the chart, which specific transmission channel from the investment fund sector to the corporate sector corresponds to the non-inflow channel that could still mitigate financial stability risks from transition-sensitive sectors?",Proxy voting/engagement,./Global Financial Stability Report 2021 Oct_p0081.png
+ammme_ee0015efa357,Physical,EU,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Scenario: A municipal water authority is directed by its City Council (CMO / Council) to drastically reduce capital expenditure (CapEx) for new infrastructure over the next five years.
+Based STRICTLY on the directional arrows in the provided IAM Conceptual Model, how does this top-down directive structurally influence the physical asset lifecycle?
+
+A. The directive flows into the Organizational Strategic Plan, then down to Asset Management Strategy and Planning, which then dictates new financial thresholds downward into Asset Management Decision-Making.
+B. The directive flows into the Organizational Strategic Plan, which then feeds directly into Risk and Review to ensure that the new CapEx constraints are audited during asset operation.
+C. The directive flows into the Organizational Strategic Plan, then down to Asset Management Strategy and Planning, which directly governs the ""Acquire"" phase to restrict new procurement.
+D. The directive flows into the Organizational Strategic Plan, then down to Asset Management Strategy and Planning, which directly modifies the ""Maintain"" phase to extend the life of existing assets.",C,./fin3.png
+ammme_ee4be815fbe2,Physical,DTI,multiple_choice,diagrams,Multi-Step & Integrative Analysis,"Based on the schematic, which assets should be classified as plant-critical for net power export (i.e., failure would prevent exporting electricity to the grid)?
+
+Choices (randomized):
+A. High-voltage transmission tower and overhead lines
+B. Fusion fuel pellet injection / target delivery system
+C. Steam turbine
+D. Step-up transformer & switchyard at the plant boundary
+E. Molten-salt primary heat transport loop (pumps/heat exchanger)
+F. Electrical generator
+G. Laser driver system (laser + power-conditioning)
+H. Turbine hall lighting system","B,C,D,E,F,G",./phy61.png
+ammme_f0dbf625b1da,Financial,ABSS,short_form,diagrams,Multi-Step & Integrative Analysis,Which specific matching principle in the diagram ensures the mortgage bank's stability against the interest rate volatility described in the text?,Interest rate matching,./Global Financial Stability Report 2011 Apr_p0129.png
+ammme_f724e8ddfdba,Financial,DRM,short_form,diagrams,Perception & Extraction,"The text highlights that cyber incidents at nonfinancial institutions could raise credit risks specifically. In Figure 3.4, which item listed within the Nonfinancial Sector box corresponds to this specific risk type mentioned in the text?",Credit and market losses,./Global Financial Stability Report 2024 Apr_p0102.png
+ammme_f7fd1746dcea,Crypto,DA,multiple_choice,charts,Multi-Step & Integrative Analysis,"Based on the text's discussion of DeFi credit and liquidity risks and Figure 3.10's visualization of utilization rates and liquidity concentration, which of the following statements about DeFi lending risk characteristics is correct?
+A. The one-year probability of liquidation for DeFi loans averages 24 percent, driven by high volatility and a rising trend in crypto prices.
+B. The expected loss from DeFi loan liquidations averaged about 1.0 percent, with overcollateralization largely mitigating losses despite the high liquidation probability.
+C. The median utilization rate for stablecoins is typically high (roughly 60-80 percent based on the chart) compared to other crypto assets whose median utilization rate remains much lower (roughly below 20 percent).
+D. The maximum utilization rate for stablecoins frequently reaches or approaches 100 percent as shown in Panel 1, indicating episodes where nearly all deposited stablecoin liquidity was loaned out.
+E. DeFi platforms set a threshold utilization rate above which lending interest rates increase steeply, serving as a mechanism analogous to traditional banking liquidity management to discourage excessive lending.
+F. Liquidity concentration in Panel 1 shows that for stablecoins, the number of accounts providing 61 percent of liquidity has a median of roughly 9-18 accounts, indicating heavy concentration.
+G. Riskier (highly leveraged) DeFi borrowers tend to exhibit both higher liquidation probability and larger expected losses compared to less leveraged borrowers.","A,B,C,E,G",./Global Financial Stability Report 2022 Apr_p0096.png
+ammme_faeceadd3a94,Physical,DTI,short_form,real-world imagery,Multi-Step & Integrative Analysis,"Based on the defined pressure zones and egress swing direction, if the mechanical latches on the doors fail, what physical state will the pressure differential naturally force the doors to maintain?",Closed against the frame,./phy26.png
+ammme_fba778c1b584,Crypto,DA,short_form,tables,Complex Quantitative Reasoning,"Using the table as a proxy for annual trading performance, what was Ethereum’s downside capture in 2025 relative to its 2024 gain, measured as the absolute 2025 close-to-close loss divided by the 2024 close-to-close gain?",0.209,./ETH_IncomeStatement_pass0014.png ; ./ETH_IncomeStatement_pass0014.csv
